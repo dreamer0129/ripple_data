@@ -11,9 +11,16 @@ from matplotlib import rcParams
 import numpy as np
 from datetime import datetime
 import os
+import warnings
+import logging
 
-# Set font support - use DejaVu for reliability
-rcParams['font.sans-serif'] = ['DejaVu Sans']
+# Suppress matplotlib font warnings for CJK characters
+warnings.filterwarnings('ignore')
+logging.getLogger('matplotlib').setLevel(logging.ERROR)
+
+# Set font support - use Noto Sans CJK for Chinese character support
+# Note: 'Noto Sans CJK JP' is the registered name in matplotlib, but the font file contains all CJK variants (SC, TC, JP, HK, KR)
+rcParams['font.sans-serif'] = ['Noto Sans CJK JP', 'DejaVu Sans']
 rcParams['axes.unicode_minus'] = False
 rcParams['figure.figsize'] = (14, 8)
 rcParams['font.size'] = 11
@@ -62,14 +69,14 @@ def generate_market_growth_chart():
     ax2.plot(years, stablecoin_vol, 's-', linewidth=3, color=COLORS['accent_green'], markersize=8, label='稳定币交易量')
 
     # Formatting
-    ax.set_xlabel('Year', fontsize=13, fontweight='bold')
-    ax.set_ylabel('B2B Cross-border Payments (Trillion USD)', fontsize=13, fontweight='bold', color=COLORS['ripple_blue'])
-    ax2.set_ylabel('Stablecoin Volume (Trillion USD)', fontsize=13, fontweight='bold', color=COLORS['accent_green'])
+    ax.set_xlabel('年份', fontsize=13, fontweight='bold')
+    ax.set_ylabel('B2B跨境支付市场 (万亿美元)', fontsize=13, fontweight='bold', color=COLORS['ripple_blue'])
+    ax2.set_ylabel('稳定币交易量 (万亿美元)', fontsize=13, fontweight='bold', color=COLORS['accent_green'])
 
     ax.tick_params(axis='y', labelcolor=COLORS['ripple_blue'])
     ax2.tick_params(axis='y', labelcolor=COLORS['accent_green'])
 
-    ax.set_title('Cross-border Payment Market & Stablecoin Volume Growth Trend (2020-2032)',
+    ax.set_title('跨境支付市场与稳定币交易量增长趋势 (2020-2032)',
                  fontsize=15, fontweight='bold', pad=20)
 
     ax.grid(True, alpha=0.3, linestyle='--')
@@ -207,7 +214,7 @@ def generate_regional_coverage_heatmap():
                    f'{int(height)}', ha='center', va='bottom', fontsize=9, fontweight='bold')
 
     ax.set_ylabel('评分 (0-10)', fontsize=12, fontweight='bold')
-    ax.set_title('Ripple在全球区域市场的覆盖度与采用评估', fontsize=14, fontweight='bold', pad=20)
+    ax.set_title('Ripple在全球地区市场的覆盖度与采用评估', fontsize=14, fontweight='bold', pad=20)
     ax.set_xticks(x)
     ax.set_xticklabels(regions, fontsize=11, fontweight='bold')
     ax.set_ylim(0, 11)
@@ -273,7 +280,7 @@ def generate_cost_comparison():
     """Generate cost savings comparison"""
     fig, ax = plt.subplots(figsize=(14, 8))
 
-    corridors = ['美国-墨西哥', '英国-菲律宾', '欧洲-泰国', '美国-巴西', '平均]']
+    corridors = ['美国-墨西哥', '英国-菲律宾', '欧洲-泰国', '美国-巴西', '平均']
 
     traditional_fees = [5.5, 6.2, 6.0, 5.8, 5.9]
     blockchain_fees = [1.2, 1.8, 1.5, 1.3, 1.45]
