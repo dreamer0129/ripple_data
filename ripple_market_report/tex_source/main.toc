@@ -1,0 +1,46 @@
+\contentsline {chapter}{执行摘要}{2}{chapter*.1}%
+\contentsline {chapter}{\numberline {1}Ripple 生态系统概述}{7}{chapter.1}%
+\contentsline {section}{\numberline {1.1}公司历史与里程碑}{7}{section.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}发展历程时间线}{7}{subsection.1.1.1}%
+\contentsline {subsection}{\numberline {1.1.2}战略转型分析}{7}{subsection.1.1.2}%
+\contentsline {section}{\numberline {1.2}产品组合与商业模式}{9}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}核心产品矩阵}{9}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}产品提及频率分析}{9}{subsection.1.2.2}%
+\contentsline {subsection}{\numberline {1.2.3}XRP + RLUSD 双资产战略}{10}{subsection.1.2.3}%
+\contentsline {section}{\numberline {1.3}商业模式分析}{10}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}收入来源}{10}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}成本优势量化}{11}{subsection.1.3.2}%
+\contentsline {section}{\numberline {1.4}竞争优势分析}{11}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}技术优势}{11}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}监管优势}{11}{subsection.1.4.2}%
+\contentsline {subsection}{\numberline {1.4.3}生态系统优势}{12}{subsection.1.4.3}%
+\contentsline {chapter}{\numberline {2}全球跨境支付市场分析}{13}{chapter.2}%
+\contentsline {section}{\numberline {2.1}市场规模与增长趋势}{13}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}全球跨境支付市场概览}{13}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}细分市场}{13}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.1.3}汇款市场专项分析}{14}{subsection.2.1.3}%
+\contentsline {section}{\numberline {2.2}行业痛点分析}{14}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}高成本问题}{14}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}低效率问题}{15}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}透明度问题}{15}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}可及性问题}{15}{subsection.2.2.4}%
+\contentsline {section}{\numberline {2.3}Ripple 如何解决行业痛点}{15}{section.2.3}%
+\contentsline {section}{\numberline {2.4}竞争格局分析}{15}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}主要竞争者对比}{16}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}竞争定位}{16}{subsection.2.4.2}%
+\contentsline {chapter}{\numberline {A}数据方法论}{17}{appendix.A}%
+\contentsline {section}{\numberline {A.1}数据来源}{17}{section.A.1}%
+\contentsline {section}{\numberline {A.2}分析方法}{17}{section.A.2}%
+\contentsline {subsection}{\numberline {A.2.1}数据提取流程}{17}{subsection.A.2.1}%
+\contentsline {subsection}{\numberline {A.2.2}统计分析}{18}{subsection.A.2.2}%
+\contentsline {section}{\numberline {A.3}数据局限性}{18}{section.A.3}%
+\contentsline {subsection}{\numberline {A.3.1}已知限制}{18}{subsection.A.3.1}%
+\contentsline {subsection}{\numberline {A.3.2}缓解措施}{18}{subsection.A.3.2}%
+\contentsline {chapter}{\numberline {B}详细数据表}{19}{appendix.B}%
+\contentsline {section}{\numberline {B.1}按年份的文章统计}{19}{section.B.1}%
+\contentsline {section}{\numberline {B.2}地理覆盖统计}{20}{section.B.2}%
+\contentsline {section}{\numberline {B.3}产品提及详细统计}{21}{section.B.3}%
+\contentsline {chapter}{\numberline {C}参考文献}{22}{appendix.C}%
+\contentsline {section}{\numberline {C.1}Ripple 官方博客文章}{22}{section.C.1}%
+\contentsline {section}{\numberline {C.2}引用频率最高的文章（Top 10）}{22}{section.C.2}%
+\contentsline {section}{\numberline {C.3}外部引用数据来源}{22}{section.C.3}%

@@ -1,0 +1,4498 @@
+[
+  {
+    "date": "2014-12-04",
+    "year": 2014,
+    "quarter": "2014-Q4",
+    "title": "Ripple Labs and Earthport Announce Global Partnership",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-labs-earthport-announce-global-partnership/"
+  },
+  {
+    "date": "2016-02-24",
+    "year": 2016,
+    "quarter": "2016-Q1",
+    "title": "Ripple and XRP Can Cut Banks’ Global Settlement Costs Up to 60 Percent",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-and-xrp-can-cut-banks-global-settlement-costs-up-to-60-percent/"
+  },
+  {
+    "date": "2016-12-07",
+    "year": 2016,
+    "quarter": "2016-Q4",
+    "title": "Fed Distributed Ledger Tech Report Singles Out Interledger",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/fed-distributed-ledger-tech-report-singles-interledger/"
+  },
+  {
+    "date": "2017-01-10",
+    "year": 2017,
+    "quarter": "2017-Q1",
+    "title": "Three Forces Shaping Payments: BCG Global Report",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/three-forces-shaping-payments-bcg-global-report/"
+  },
+  {
+    "date": "2017-01-10",
+    "year": 2017,
+    "quarter": "2017-Q1",
+    "title": "Bitstamp Now Trading XRP with 0% Fees",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/bitstamp-now-trading-xrp/"
+  },
+  {
+    "date": "2017-01-19",
+    "year": 2017,
+    "quarter": "2017-Q1",
+    "title": "Ryan Zagone Recognized as BAFT Future Leader",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ryan-zagone-recognized-as-baft-future-leader/"
+  },
+  {
+    "date": "2017-01-24",
+    "year": 2017,
+    "quarter": "2017-Q1",
+    "title": "Ripple Comments on OCC Paper",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/ripple-comments-occ-paper/"
+  },
+  {
+    "date": "2017-02-02",
+    "year": 2017,
+    "quarter": "2017-Q1",
+    "title": "National Bank of Abu Dhabi: First Middle East Bank to Use Ripple for Cross-Border Payments",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/national-bank-of-abu-dhabi-first-middle-eastern-bank-to-use-ripple-for-cross-border-payments/"
+  },
+  {
+    "date": "2017-02-16",
+    "year": 2017,
+    "quarter": "2017-Q1",
+    "title": "BitGo Builds Enterprise Wallet for XRP",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/bitgo-builds-enterprise-wallet-xrp/"
+  },
+  {
+    "date": "2017-12-06",
+    "year": 2017,
+    "quarter": "2017-Q4",
+    "title": "Japan Bank Consortium Moves to Become Production-ready",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/japan-bank-consortium-moves-become-production-ready/"
+  },
+  {
+    "date": "2017-12-08",
+    "year": 2017,
+    "quarter": "2017-Q4",
+    "title": "Ripple Escrows 55 Billion XRP for Supply Predictability",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-escrows-55-billion-xrp-for-supply-predictability/"
+  },
+  {
+    "date": "2017-12-12",
+    "year": 2017,
+    "quarter": "2017-Q4",
+    "title": "How XRP Stacks Up Against Other Digital Assets",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/xrp-stacks-digital-assets/"
+  },
+  {
+    "date": "2017-12-16",
+    "year": 2017,
+    "quarter": "2017-Q4",
+    "title": "An Explanation of Ripple’s XRP Escrow",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/explanation-ripples-xrp-escrow/"
+  },
+  {
+    "date": "2017-12-22",
+    "year": 2017,
+    "quarter": "2017-Q4",
+    "title": "Happy 5th Anniversary, XRP Ledger!",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/happy-5th-anniversary-xrp-ledger/"
+  },
+  {
+    "date": "2017-12-22",
+    "year": 2017,
+    "quarter": "2017-Q4",
+    "title": "XRP Now Available on 50 Exchanges Worldwide",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/xrp-now-available-on-50-exchanges-worldwide/"
+  },
+  {
+    "date": "2018-01-11",
+    "year": 2018,
+    "quarter": "2018-Q1",
+    "title": "MoneyGram to Use XRP for Faster International Payments",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/moneygram-use-xrp-faster-international-payments/"
+  },
+  {
+    "date": "2018-01-19",
+    "year": 2018,
+    "quarter": "2018-Q1",
+    "title": "Top 9 Frequently Asked Questions About Ripple and XRP",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/top-9-frequently-asked-questions-ripple-xrp/"
+  },
+  {
+    "date": "2018-01-24",
+    "year": 2018,
+    "quarter": "2018-Q1",
+    "title": "Q4 2017 XRP Markets Report",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/q4-2017-xrp-markets-report/"
+  },
+  {
+    "date": "2018-01-24",
+    "year": 2018,
+    "quarter": "2018-Q1",
+    "title": "More Global Payment Providers, IDT and MercuryFX, Sign Up to Use XRP",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/more-global-payment-providers-idt-and-mercuryfx-sign-up-to-use-xrp/"
+  },
+  {
+    "date": "2018-01-31",
+    "year": 2018,
+    "quarter": "2018-Q1",
+    "title": "SBI Virtual Currencies to Exclusively List XRP at Launch",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/sbi-virtual-currencies-to-exclusively-list-xrp-at-launch/"
+  },
+  {
+    "date": "2018-02-03",
+    "year": 2018,
+    "quarter": "2018-Q1",
+    "title": "The Case for More Decentralization",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-case-for-more-decentralization/"
+  },
+  {
+    "date": "2018-02-07",
+    "year": 2018,
+    "quarter": "2018-Q1",
+    "title": "LianLian International Joins RippleNet to Provide Faster Payments into China",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/lianlian-pay-joins-ripplenet-provide-faster-payments-china/"
+  },
+  {
+    "date": "2018-02-14",
+    "year": 2018,
+    "quarter": "2018-Q1",
+    "title": "Ripple and Saudi Arabian Monetary Authority (SAMA) Offer Pilot Program for Saudi Banks",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-and-saudi-arabian-monetary-authority-offer-pilot-program-for-saudi-banks/"
+  },
+  {
+    "date": "2018-02-21",
+    "year": 2018,
+    "quarter": "2018-Q1",
+    "title": "RippleNet Strengthens Emerging Markets Access into India, Brazil and China",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripplenet-strengthens-emerging-markets-access-into-india-brazil-and-china/"
+  },
+  {
+    "date": "2018-02-22",
+    "year": 2018,
+    "quarter": "2018-Q1",
+    "title": "Continued Decentralization & the XRP Ledger Consensus Protocol",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/continued-decentralization-xrp-ledger-consensus-protocol/"
+  },
+  {
+    "date": "2018-12-01",
+    "year": 2018,
+    "quarter": "2018-Q4",
+    "title": "The Ripple Drop - Episode 7",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-episode-7/"
+  },
+  {
+    "date": "2018-12-19",
+    "year": 2018,
+    "quarter": "2018-Q4",
+    "title": "Ask Me Anything with Brad Garlinghouse and Monica Long",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/ask-me-anything-with-brad-garlinghouse-and-monica-long/"
+  },
+  {
+    "date": "2018-12-20",
+    "year": 2018,
+    "quarter": "2018-Q4",
+    "title": "2018: The Year of Breakthroughs in Blockchain",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/2018-the-year-of-breakthroughs-in-blockchain/"
+  },
+  {
+    "date": "2018-12-26",
+    "year": 2018,
+    "quarter": "2018-Q4",
+    "title": "The Ripple Drop – Episode 8",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-episode-8/"
+  },
+  {
+    "date": "2019-01-08",
+    "year": 2019,
+    "quarter": "2019-Q1",
+    "title": "RippleNet Surpasses 200 Customers Worldwide",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripplenet-surpasses-200-customers-worldwide/"
+  },
+  {
+    "date": "2019-01-24",
+    "year": 2019,
+    "quarter": "2019-Q1",
+    "title": "Stablecoins: A Lesson in Market Predictions",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/stablecoins-a-lesson-in-market-predictions/"
+  },
+  {
+    "date": "2019-01-25",
+    "year": 2019,
+    "quarter": "2019-Q1",
+    "title": "Q4 2018 XRP Markets Report",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/q4-2018-xrp-markets-report/"
+  },
+  {
+    "date": "2019-02-01",
+    "year": 2019,
+    "quarter": "2019-Q1",
+    "title": "The Ripple Drop – Episode 9",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-episode-9/"
+  },
+  {
+    "date": "2019-02-07",
+    "year": 2019,
+    "quarter": "2019-Q1",
+    "title": "University Blockchain Research Initiative Expands Global Footprint with 11 New Partners",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/university-blockchain-research-initiative-expands-global-footprint-with-11-new-partners/"
+  },
+  {
+    "date": "2019-02-14",
+    "year": 2019,
+    "quarter": "2019-Q1",
+    "title": "Investing in Wietse Wind’s XRPL Labs",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/investing-in-wietse-winds-xrpl-labs/"
+  },
+  {
+    "date": "2019-02-16",
+    "year": 2019,
+    "quarter": "2019-Q1",
+    "title": "On Campus: Fundação Getúlio Vargas Is Training Brazil’s Next-Gen Workforce on Blockchain",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/on-campus-fundacao-getulio-vargas-is-training-brazils-next-gen-workforce-on-blockchain/"
+  },
+  {
+    "date": "2019-12-11",
+    "year": 2019,
+    "quarter": "2019-Q4",
+    "title": "Swell 2019: Fueling Blockchain Adoption and Innovation",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/swell-2019-fueling-blockchain-adoption-and-innovation/"
+  },
+  {
+    "date": "2019-12-13",
+    "year": 2019,
+    "quarter": "2019-Q4",
+    "title": "SendFriend Uses On-Demand Liquidity to Save Customers Up to 80% In Remittance Fees",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/sendfriend-uses-on-demand-liquidity-to-save-customers-up-to-80-in-remittance-fees/"
+  },
+  {
+    "date": "2019-12-24",
+    "year": 2019,
+    "quarter": "2019-Q4",
+    "title": "Swell 2019: Closing Academia and Industry’s Blockchain Gap Through UBRI",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/swell-2019-closing-academia-and-industrys-blockchain-gap-through-ubri/"
+  },
+  {
+    "date": "2019-12-27",
+    "year": 2019,
+    "quarter": "2019-Q4",
+    "title": "The Ripple Drop: Predictions for 2020",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-predictions-for-2020/"
+  },
+  {
+    "date": "2020-01-10",
+    "year": 2020,
+    "quarter": "2020-Q1",
+    "title": "On Campus: Democratizing the World’s Economy With Blockchain",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/on-campus-democratizing-the-worlds-economy-with-blockchain/"
+  },
+  {
+    "date": "2020-01-16",
+    "year": 2020,
+    "quarter": "2020-Q1",
+    "title": "The Ripple Drop: On the Ground at Swell 2019",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-on-the-ground-at-swell-2019/"
+  },
+  {
+    "date": "2020-01-17",
+    "year": 2020,
+    "quarter": "2020-Q1",
+    "title": "The Growing Remittance Market in Asia-Pacific: 2020 Global Payment Opportunities",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-growing-remittance-market-in-asia-pacific-2020-global-payment-opportunities/"
+  },
+  {
+    "date": "2020-01-22",
+    "year": 2020,
+    "quarter": "2020-Q1",
+    "title": "How Blockchain and Crypto Meet Growing SME Demand",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/how-blockchain-and-crypto-meet-growing-sme-demand/"
+  },
+  {
+    "date": "2020-01-22",
+    "year": 2020,
+    "quarter": "2020-Q1",
+    "title": "BitPay Adds XRP for Thousands of Merchants",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/bitpay-adds-xrp-for-thousands-of-merchants/"
+  },
+  {
+    "date": "2020-01-23",
+    "year": 2020,
+    "quarter": "2020-Q1",
+    "title": "Q4 2019 XRP Markets Report",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/q4-2019-xrp-markets-report/"
+  },
+  {
+    "date": "2020-01-31",
+    "year": 2020,
+    "quarter": "2020-Q1",
+    "title": "The Sign of a Stabilizing Market: XRP Utility",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-sign-of-a-stabilizing-market-xrp-utility/"
+  },
+  {
+    "date": "2020-02-05",
+    "year": 2020,
+    "quarter": "2020-Q1",
+    "title": "Enabling Faster Cross-Border Payments Between the U.S. and Mexico",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/enabling-faster-cross-border-payments-between-the-us-and-mexico/"
+  },
+  {
+    "date": "2020-02-06",
+    "year": 2020,
+    "quarter": "2020-Q1",
+    "title": "Enabling Global Real-Time Payments Everywhere to Everyone",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/enabling-global-real-time-payments/"
+  },
+  {
+    "date": "2020-02-12",
+    "year": 2020,
+    "quarter": "2020-Q1",
+    "title": "Amendments: Ensuring Sensible Evolution of the XRP Ledger",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/amendments-ensuring-sensible-evolution-of-the-xrp-ledger/"
+  },
+  {
+    "date": "2020-02-13",
+    "year": 2020,
+    "quarter": "2020-Q1",
+    "title": "BRD Supports XRP and Launches Enterprise Expansion",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/brd-supports-xrp-and-launches-enterprise-expansion/"
+  },
+  {
+    "date": "2020-02-13",
+    "year": 2020,
+    "quarter": "2020-Q1",
+    "title": "BRD Launches Blockset with XRP",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/brd-launches-blockset-with-xrp/"
+  },
+  {
+    "date": "2020-02-26",
+    "year": 2020,
+    "quarter": "2020-Q1",
+    "title": "Sentbe, Hanpass, WireBarley and More Leverage RippleNet to Improve Remittances in Korea",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/sentbe-hanpass-wirebarley-and-more-leverage-ripplenet-to-improve-remittances-in-korea/"
+  },
+  {
+    "date": "2020-02-26",
+    "year": 2020,
+    "quarter": "2020-Q1",
+    "title": "Azimo Uses On-Demand Liquidity for Faster International Payments Into the Philippines",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/azimo-uses-on-demand-liquidity-for-faster-international-payments-into-the-philippines/"
+  },
+  {
+    "date": "2020-02-28",
+    "year": 2020,
+    "quarter": "2020-Q1",
+    "title": "The Ripple Drop: Liquidity Explained and the Evolution of the XRP Ledger",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-liquidity-explained-and-the-evolution-of-the-xrp-ledger/"
+  },
+  {
+    "date": "2020-12-02",
+    "year": 2020,
+    "quarter": "2020-Q4",
+    "title": "How Do Derivatives Drive New Entrants Into the Crypto Market?",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/how-do-derivatives-drive-new-entrants-into-the-crypto-market/"
+  },
+  {
+    "date": "2020-12-04",
+    "year": 2020,
+    "quarter": "2020-Q4",
+    "title": "CBDCs and Interoperability: Bridging the Gap in Innovation",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/cbdcs-and-interoperability-bridging-the-gap-in-innovation/"
+  },
+  {
+    "date": "2020-12-15",
+    "year": 2020,
+    "quarter": "2020-Q4",
+    "title": "Ripple Adds Sandie O’Connor To Board of Directors",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/ripple-adds-sandie-oconnor-to-board-of-directors/"
+  },
+  {
+    "date": "2020-12-21",
+    "year": 2020,
+    "quarter": "2020-Q4",
+    "title": "Our Commitment To Combating Food Scarcity With Eat. Learn. Play.",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/our-commitment-to-combating-food-scarcity-with-eat-learn-play/"
+  },
+  {
+    "date": "2020-12-23",
+    "year": 2020,
+    "quarter": "2020-Q4",
+    "title": "The SEC’s Attack on Crypto in the United States",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-secs-attack-on-crypto-in-the-united-states/"
+  },
+  {
+    "date": "2020-12-30",
+    "year": 2020,
+    "quarter": "2020-Q4",
+    "title": "Our Statement On Recent Market Participant Activity",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/our-statement-to-recent-market-participant-activity/"
+  },
+  {
+    "date": "2021-01-07",
+    "year": 2021,
+    "quarter": "2021-Q1",
+    "title": "Partnership, Interoperability and Neutral Bridge Currencies: Key to CBDC Success",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/partnership-interoperability-and-neutral-bridge-currencies-key-to-cbdc-success/"
+  },
+  {
+    "date": "2021-01-09",
+    "year": 2021,
+    "quarter": "2021-Q1",
+    "title": "Issuing Stablecoins on the XRP Ledger",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/issuing-stablecoins-on-the-xrp-ledger/"
+  },
+  {
+    "date": "2021-01-12",
+    "year": 2021,
+    "quarter": "2021-Q1",
+    "title": "Accelerating Financial Inclusion Through Technology",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/accelerating-financial-inclusion-through-technology/"
+  },
+  {
+    "date": "2021-01-14",
+    "year": 2021,
+    "quarter": "2021-Q1",
+    "title": "bKash and Mobile Money Connect Through RippleNet To Power Wallet-To-Wallet Remittances",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/bkash-and-mobile-money-connect-through-ripplenet-to-power-wallet-to-wallet-remittances/"
+  },
+  {
+    "date": "2021-01-20",
+    "year": 2021,
+    "quarter": "2021-Q1",
+    "title": "Crypto and Blockchain: Looking Ahead To 2021 and Beyond",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/crypto-and-blockchain-looking-ahead-to-2021-and-beyond/"
+  },
+  {
+    "date": "2021-01-22",
+    "year": 2021,
+    "quarter": "2021-Q1",
+    "title": "Why This Academic Brings a Business School Mindset To Her Technology Programs",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/why-this-academic-brings-a-business-school-mindset-to-her-technology-programs/"
+  },
+  {
+    "date": "2021-01-26",
+    "year": 2021,
+    "quarter": "2021-Q1",
+    "title": "Ripple 2020 Momentum",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-2020-momentum/"
+  },
+  {
+    "date": "2021-01-27",
+    "year": 2021,
+    "quarter": "2021-Q1",
+    "title": "Key Benefits of Building on the XRP Ledger",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/key-benefits-of-building-on-the-xrp-ledger/"
+  },
+  {
+    "date": "2021-01-30",
+    "year": 2021,
+    "quarter": "2021-Q1",
+    "title": "SEC Update — Preliminary Ripple Response",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/sec-update-preliminary-ripple-response/"
+  },
+  {
+    "date": "2021-02-02",
+    "year": 2021,
+    "quarter": "2021-Q1",
+    "title": "Creating a More Inclusive and Equitable Workplace",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/creating-a-more-inclusive-and-equitable-workplace/"
+  },
+  {
+    "date": "2021-02-05",
+    "year": 2021,
+    "quarter": "2021-Q1",
+    "title": "RippleNet Is Now SOC 2 Certified",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripplenet-is-now-soc-2-certified/"
+  },
+  {
+    "date": "2021-02-06",
+    "year": 2021,
+    "quarter": "2021-Q1",
+    "title": "Q4 2020 XRP Markets Report",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/q4-2020-xrp-markets-report/"
+  },
+  {
+    "date": "2021-02-09",
+    "year": 2021,
+    "quarter": "2021-Q1",
+    "title": "Fostering Financial Inclusion via Real-Time Digital Payments",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/fostering-financial-inclusion-via-real-time-digital-payments/"
+  },
+  {
+    "date": "2021-02-12",
+    "year": 2021,
+    "quarter": "2021-Q1",
+    "title": "LuLu Exchange and Federal Bank Enhance Cross-Border Payments Experience into India with RippleNet",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/lulu-exchange-and-federal-bank-connect-on-ripplenet-cloud-to-enhance-cross-border-payments-experience-into-india/"
+  },
+  {
+    "date": "2021-02-23",
+    "year": 2021,
+    "quarter": "2021-Q1",
+    "title": "Black at Ripple’s Safiya Walker on the Importance of Inclusion and Always Showing Up",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/black-at-ripples-safiya-walker-on-the-importance-of-inclusion-and-always-showing-up/"
+  },
+  {
+    "date": "2021-02-25",
+    "year": 2021,
+    "quarter": "2021-Q1",
+    "title": "Setting the Stage for Digital Global Payments",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/setting-the-stage-for-digital-global-payments/"
+  },
+  {
+    "date": "2021-12-22",
+    "year": 2021,
+    "quarter": "2021-Q4",
+    "title": "The Ripple Drop: From the 2021 Apex XRPL Developer Summit",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-from-the-2021-apex-xrpl-developer-summit/"
+  },
+  {
+    "date": "2022-01-12",
+    "year": 2022,
+    "quarter": "2022-Q1",
+    "title": "A Turning Point in Underserved Markets",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/a-turning-point-to-underserved-markets/"
+  },
+  {
+    "date": "2022-01-25",
+    "year": 2022,
+    "quarter": "2022-Q1",
+    "title": "Crypto 2022: The New Normal in Finance",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/crypto-2022-the-new-normal-in-finance/"
+  },
+  {
+    "date": "2022-01-29",
+    "year": 2022,
+    "quarter": "2022-Q1",
+    "title": "Q4 2021 XRP Markets Report",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/q4-2021-xrp-markets-report/"
+  },
+  {
+    "date": "2022-02-10",
+    "year": 2022,
+    "quarter": "2022-Q1",
+    "title": "An Inside Look at New Value: Crypto Trends in Business and Beyond",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/2022-new-value-report-crypto-trends-in-business-and-beyond/"
+  },
+  {
+    "date": "2022-12-06",
+    "year": 2022,
+    "quarter": "2022-Q4",
+    "title": "On-Demand Liquidity for Corporate Enterprises: International Trade Finance",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/on-demand-liquidity-for-corporate-enterprises-international-trade-finance/"
+  },
+  {
+    "date": "2022-12-14",
+    "year": 2022,
+    "quarter": "2022-Q4",
+    "title": "Pioneering Sustainability Technologies with Crypto and Blockchain",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/pioneering-sustainability-technologies-with-crypto-and-blockchain/"
+  },
+  {
+    "date": "2022-12-15",
+    "year": 2022,
+    "quarter": "2022-Q4",
+    "title": "On-Demand Liquidity for Corporate Enterprises: Treasury Management",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/on-demand-liquidity-for-corporate-enterprises-treasury-management/"
+  },
+  {
+    "date": "2023-01-07",
+    "year": 2023,
+    "quarter": "2023-Q1",
+    "title": "NFT Partner Spotlight: Mintable",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/nft-partner-spotlight-mintable/"
+  },
+  {
+    "date": "2023-01-11",
+    "year": 2023,
+    "quarter": "2023-Q1",
+    "title": "Crypto 2023: A Focus on Real-World Utility",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/crypto-2023-a-focus-on-real-world-utility/"
+  },
+  {
+    "date": "2023-01-18",
+    "year": 2023,
+    "quarter": "2023-Q1",
+    "title": "Maximizing Creator Value with Built-in Royalties",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/maximizing-creator-value-with-built-in-royalties/"
+  },
+  {
+    "date": "2023-01-26",
+    "year": 2023,
+    "quarter": "2023-Q1",
+    "title": "The State of Global Central Bank Digital Currency (CBDC) Adoption with Darrell Duffie",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-state-of-global-cbdc-adoption-with-darrell-duffie/"
+  },
+  {
+    "date": "2023-01-27",
+    "year": 2023,
+    "quarter": "2023-Q1",
+    "title": "Ripple Names Monica Long As President",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-names-monica-long-as-president/"
+  },
+  {
+    "date": "2023-01-31",
+    "year": 2023,
+    "quarter": "2023-Q1",
+    "title": "Q4 2022 XRP Markets Report",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/q4-2022-xrp-markets-report/"
+  },
+  {
+    "date": "2023-02-14",
+    "year": 2023,
+    "quarter": "2023-Q1",
+    "title": "Freeing Trapped Capital to Drive Business Growth",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/freeing-trapped-capital-to-drive-business-growth/"
+  },
+  {
+    "date": "2023-02-16",
+    "year": 2023,
+    "quarter": "2023-Q1",
+    "title": "Ripple’s Creator Fund Enables Phygital NFT Projects on the XRP Ledger",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripples-creator-fund-enables-phygital-nft-projects-on-the-xrp-ledger/"
+  },
+  {
+    "date": "2023-02-23",
+    "year": 2023,
+    "quarter": "2023-Q1",
+    "title": "How Carbon Credits Can Finance Climate Action",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/how-carbon-credits-can-finance-climate-action/"
+  },
+  {
+    "date": "2023-02-28",
+    "year": 2023,
+    "quarter": "2023-Q1",
+    "title": "Innovation in Central Bank Digital Currencies",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/innovation-in-central-bank-digital-currencies/"
+  },
+  {
+    "date": "2023-12-09",
+    "year": 2023,
+    "quarter": "2023-Q4",
+    "title": "Four Key Takeaways from Swell 2023",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/four-key-takeaways-from-swell-2023/"
+  },
+  {
+    "date": "2023-12-13",
+    "year": 2023,
+    "quarter": "2023-Q4",
+    "title": "Demystifying Central Bank Digital Currencies",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/demystifying-central-bank-digital-currencies/"
+  },
+  {
+    "date": "2023-12-13",
+    "year": 2023,
+    "quarter": "2023-Q4",
+    "title": "The Evolution of Customer Loyalty With Tokenization",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-evolution-of-customer-loyalty-with-tokenizaiton/"
+  },
+  {
+    "date": "2023-12-20",
+    "year": 2023,
+    "quarter": "2023-Q4",
+    "title": "2024 Crypto Predictions from Ripple Leadership",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/2024-crypto-predictions-from-ripple-leadership/"
+  },
+  {
+    "date": "2024-01-03",
+    "year": 2024,
+    "quarter": "2024-Q1",
+    "title": "IT Services Businesses Supercharge Global Payments with Blockchain",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/it-services-businesses-supercharge-global-payments-with-blockchain/"
+  },
+  {
+    "date": "2024-01-06",
+    "year": 2024,
+    "quarter": "2024-Q1",
+    "title": "Exploring the Advantages and Considerations of Central Bank Digital Currencies",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-benefits-and-risks-of-central-bank-digital-currencies/"
+  },
+  {
+    "date": "2024-01-17",
+    "year": 2024,
+    "quarter": "2024-Q1",
+    "title": "Exploring the Legal Landscape of Digital Finance with Dr. Robert Walters",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/exploring-the-legal-landscape-of-digital-finance-with-dr-robert-walters/"
+  },
+  {
+    "date": "2024-02-03",
+    "year": 2024,
+    "quarter": "2024-Q1",
+    "title": "New Frameworks for Regulating Decentralized Finance",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/new-frameworks-for-regulating-decentralized-finance/"
+  },
+  {
+    "date": "2024-02-07",
+    "year": 2024,
+    "quarter": "2024-Q1",
+    "title": "The Emerging Tokenized Economy - Part 1",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-emerging-tokenized-economy/"
+  },
+  {
+    "date": "2024-02-08",
+    "year": 2024,
+    "quarter": "2024-Q1",
+    "title": "Q4 2023 XRP Markets Report",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/q4-2023-xrp-markets-report/"
+  },
+  {
+    "date": "2024-02-13",
+    "year": 2024,
+    "quarter": "2024-Q1",
+    "title": "Business Strategies for Navigating Tokenization - Part 2",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/business-strategies-for-navigating-tokenization-part-2/"
+  },
+  {
+    "date": "2024-02-20",
+    "year": 2024,
+    "quarter": "2024-Q1",
+    "title": "Blockchain in Global Payments: 4 Key Insights",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/blockchain-in-global-payments-4-key-insights/"
+  },
+  {
+    "date": "2024-02-29",
+    "year": 2024,
+    "quarter": "2024-Q1",
+    "title": "Building for the Digital Asset Future",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/building-for-the-digital-asset-future/"
+  },
+  {
+    "date": "2024-12-03",
+    "year": 2024,
+    "quarter": "2024-Q4",
+    "title": "6 Common Cross-Border Payment Challenges for Local Banks",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/6-common-cross-border-payment-challenges-for-local-banks/"
+  },
+  {
+    "date": "2024-12-03",
+    "year": 2024,
+    "quarter": "2024-Q4",
+    "title": "Ripple Joins Pledge 1% to Expand Commitment to Social Impact and Blockchain Innovation",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-joins-pledge-1-percent-to-expand-commitment-to-social-impact-and-blockchain-innovation/"
+  },
+  {
+    "date": "2024-12-11",
+    "year": 2024,
+    "quarter": "2024-Q4",
+    "title": "4 Key Themes from Ripple’s Annual Swell Conference",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/4-key-themes-from-ripples-annual-swell-conference/"
+  },
+  {
+    "date": "2024-12-18",
+    "year": 2024,
+    "quarter": "2024-Q4",
+    "title": "4 Digital Asset Trends Making Waves in the Middle East",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/4-digital-asset-trends-making-waves-in-the-middle-east/"
+  },
+  {
+    "date": "2025-01-14",
+    "year": 2025,
+    "quarter": "2025-Q1",
+    "title": "How To Spot and Report Crypto Giveaway Scams",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/how-to-spot-and-report-crypto-scams/"
+  },
+  {
+    "date": "2025-01-19",
+    "year": 2025,
+    "quarter": "2025-Q1",
+    "title": "3 Key Digital Asset Trends in Asia Pacific",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/3-key-digital-asset-trends-in-asia-pacific/"
+  },
+  {
+    "date": "2025-01-21",
+    "year": 2025,
+    "quarter": "2025-Q1",
+    "title": "XRP Community Day 2025: A Global Celebration of Innovation and Momentum",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/xrp-community-day-2025-a-global-celebration-of-innovation-and-momentum/"
+  },
+  {
+    "date": "2025-01-24",
+    "year": 2025,
+    "quarter": "2025-Q1",
+    "title": "2025 Crypto Predictions from Ripple Leadership",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/2025-crypto-predictions-from-ripple-leadership/"
+  },
+  {
+    "date": "2025-01-27",
+    "year": 2025,
+    "quarter": "2025-Q1",
+    "title": "Crypto Momentum in the US: What’s Next for Ripple Payments",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/crypto-momentum-in-the-us-whats-next-for-ripple-payments/"
+  },
+  {
+    "date": "2025-01-30",
+    "year": 2025,
+    "quarter": "2025-Q1",
+    "title": "Stablecoin Regulation: The Opportunity and Benefits of Fungible Global Assets",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/stablecoin-regulation/"
+  },
+  {
+    "date": "2025-01-31",
+    "year": 2025,
+    "quarter": "2025-Q1",
+    "title": "Q4 2024 XRP Markets Report",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/q4-2024-xrp-markets-report/"
+  },
+  {
+    "date": "2025-01-31",
+    "year": 2025,
+    "quarter": "2025-Q1",
+    "title": "XRP Community Day 2025: A Record-Breaking Event Uniting the Global Community",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/xrp-community-day-2025-a-record-breaking-event-uniting-the-global-community/"
+  },
+  {
+    "date": "2025-02-05",
+    "year": 2025,
+    "quarter": "2025-Q1",
+    "title": "How Custodians Can Meet Institutional Crypto Custody Needs",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/institutional-crypto-custody-and-custodians/"
+  },
+  {
+    "date": "2025-02-11",
+    "year": 2025,
+    "quarter": "2025-Q1",
+    "title": "What is Real-World Asset (RWA) Tokenization?",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/real-world-asset-tokenization/"
+  },
+  {
+    "date": "2025-02-12",
+    "year": 2025,
+    "quarter": "2025-Q1",
+    "title": "Unlocking New Fintech Revenue Streams with Digital Asset Custody",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/institutional-crypto-custody-fintechs-neobanks/"
+  },
+  {
+    "date": "2025-02-20",
+    "year": 2025,
+    "quarter": "2025-Q1",
+    "title": "What is a Stablecoin? Types, How They Work & Regulations",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/stablecoin/"
+  },
+  {
+    "date": "2025-02-20",
+    "year": 2025,
+    "quarter": "2025-Q1",
+    "title": "What is a Stablecoin? Types, How They Work & Regulations",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/going-cashless-stablecoin-payments-101/"
+  },
+  {
+    "date": "2025-02-25",
+    "year": 2025,
+    "quarter": "2025-Q1",
+    "title": "Institutional DeFi on the XRP Ledger: What's Live and What's Next",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/institutional-defi-xrp-ledger/"
+  },
+  {
+    "date": "2025-12-02",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Scammers Rely on Silence: Staying Vigilant Against Scams This Holiday Season",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/scammers-rely-on-silence-staying-vigilant-against-scams-this-holiday-season/"
+  },
+  {
+    "date": "2025-12-04",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Building the One-Stop Shop for Digital Asset Infrastructure",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/building-the-one-stop-shop-for-digital-asset-infrastructure/"
+  },
+  {
+    "date": "2025-12-09",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Five Themes that Defined Ripple Swell 2025",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/five-themes-that-defined-ripple-swell-2025/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ushering in the Future of Crypto Payments with Stablecoins",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ushering-in-the-future-of-crypto-payments-with-stablecoins/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Stablecoin Use Cases: What Are They Used For?",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/stablecoin-use-cases/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Stablecoin Remittances: Efficiency, Cost & Other Benefits",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/stablecoin-remittances-efficiency-cost-and-other-benefits/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Next Evolution of Crypto for Business",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-next-evolution-of-crypto-for-business/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Rise of Global Stablecoins on the XRPL: Real Utility, Real Adoption",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-rise-of-global-stablecoins-on-the-xrpl/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Q2 2021 XRP Markets Report",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/q2-2021-xrp-markets-report/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Making the Digital Economy Safe for Business",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/making-the-digital-economy-safe-for-business/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Azimo and SCB Runs on Ripple for Instant Payments Into Thailand",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/azimo-and-scb-runs-on-ripple-for-instant-payments-into-thailand/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Don't Believe All the Hype Part 1: Where Banks Should Focus Their Blockchain Efforts",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/dont-believe-all-the-hype-part-1-where-banks-should-focus-their-blockchain-efforts/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "CBDCs: A New Chapter in Global Banking",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/cbdcs-a-new-chapter-in-global-banking/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Coincheck Lists XRP on Its Digital Asset Exchange",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/coincheck-lists-xrp-digital-asset-exchange/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Bitrue Reaps the Rewards of Putting XRP at the Center of its Digital Assets Platform",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/bitrue-reaps-the-rewards-of-putting-xrp-at-the-center-of-its-digital-assets-platform/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "UAE Stablecoin Regulation: A Blueprint for Financial Innovation",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/uae-stablecoin-regulation-a-blueprint-for-financial-innovation/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Cross Border Payments: A Guide to International Payments",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/cross-border-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Why Crypto Liquidity Matters in the Modern Financial Landscape",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/why-crypto-liquidity-matters-in-the-modern-financial-landscape/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "OCC’s Embrace of Digital Assets and Banks Opportunity to Integrate",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/occs-embrace-of-digital-assets-and-banks-opportunity-to-integrate/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "On-Demand Liquidity Spans Worldwide",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/on-demand-liquidity-spans-worldwide/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Preparing Your Business to Be Crypto Competitive",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/preparing-your-business-to-be-crypto-competitive/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Liquidity Hub for the Enterprise",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-liquidity-hub-for-the-enterprise/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Digital Asset Custody: A Guide to Crypto Custody for Institutions​",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/digital-asset-custody/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple and Tranglo Singapore’s Partnership Scales to New Heights in Asia-Pacific",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-and-tranglo-singapores-partnership-scales-to-new-heights-in-asia-pacific/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Q3 2020 XRP Markets Report",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/q3-2020-xrp-markets-report/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Expands Multichain Interoperability Infrastructure with Wormhole Integration",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-expands-multichain-interoperability-infrastructure-with-wormhole/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How the Tokenization of Financial Assets is Transforming Financial Services",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/asset-tokenization-financial-services/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "A New Era of Stablecoins: Ripple USD Begins Testing on the XRP Ledger Mainnet",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/a-new-era-of-stablecoins-ripple-usd-begins-testing-on-the-xrp-ledger-mainnet/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Why Real-Time Payments Are More Important Than Ever",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/why-real-time-payments-are-more-important-than-ever/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Partners with Travelex Bank to Bring Crypto-Enabled Payments Solutions to Brazil",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-partners-with-travelex-bank-to-bring-crypto-enabled-payments-solutions-to-brazil/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Unlocking Global Liquidity Bottlenecks with RippleNet",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/unlocking-global-liquidity-bottlenecks-with-ripplenet/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Q2 2020 XRP Markets Report",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/q2-2020-xrp-markets-report/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Reimagines Giving with $25M Stablecoin-Powered Donation",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-reimagines-giving-with-25-m-stablecoin-powered-donation/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple to Place 55 Billion XRP in Escrow to Ensure Certainty of Total XRP Supply",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-to-place-55-billion-xrp-in-escrow-to-ensure-certainty-into-total-xrp-supply/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "A Primer on Secure Digital Asset Custody Solutions",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/crypto-custody-security/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Announcing Brooks Entwistle: Scaling Ripple’s Momentum in APAC",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/announcing-brooks-entwistle-scaling-ripples-momentum-in-se-asia/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Q1 2020 XRP Markets Report",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/q1-2020-xrp-markets-report/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Al Ansari Exchange Taps RippleNet Cloud to Enable Cross-Border Remittances to Malaysia with MoneyMatch",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/al-ansari-exchange-taps-ripplenet-cloud-to-enable-cross-border-remittances-to-malaysia-with-moneymatch/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Blockchain in Payments Report 2020: From Adoption To Growth",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/blockchain-in-payments-report-2020-from-adoption-to-growth/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "From Vision to Realization: Tokenizing Real Estate on the XRP Ledger",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/tokenizing-real-estate-on-the-xrp-ledger/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Not all Stablecoins are Created Equal: Why Infrastructure Matters More than Hype",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/not-all-stablecoins-are-created-equal/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Federal Reserve Task Force: Ripple Improves Speed and Transparency of Global Payments",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/federal-reserve-task-force-ripple-improves-speed-transparency-global-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Interoperability Will Determine CBDC Winners and Losers",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/interoperability-will-determine-cbdc-winners-and-losers/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Santander Partners with Ripple to Bring Certainty and Speed to International Payments",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/santander-partners-with-ripple-to-bring-certainty-and-speed-to-international-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Swell 2019: MoneyGram CEO Says 10% of Transactions Between Mexico and U.S. Use On-Demand Liquidity",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/swell-2019-moneygram-ceo-says-10-of-transactions-between-mexico-and-us-use-on-demand-liquidity/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Multichain Future is Here: Ripple USD (RLUSD) Expands to L2s with Wormhole’s NTT Standard",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-usd-rlusd-expands-to-l2s-with-wormhole-ntt-standard/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Lemonway Leverages RippleNet To Unlock Faster Euro-To-Euro Payments",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/lemonway-leverages-ripplenet-to-unlock-faster-euro-to-euro-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "RippleNet Grows to More Than 100 Financial Institutions",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripplenet-grows-to-over-100-financial-institutions/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "New Features Increase XRP Ledger Transaction Throughput to Same Level as Visa",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-continues-to-bring-internet-of-value-to-life-new-features-increase-transaction-throughput-to-same-level-as-visa/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Powered Mobile App to Provide On-Demand Domestic Payments in Japan",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-powered-mobile-app-provide-demand-domestic-payments-japan/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Santander Launches First Mobile App for Global Payments Using Ripple’s xCurrent",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/santander-launches-first-mobile-app-for-global-payments-using-ripples-xcurrent/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Forty Seven Japanese Banks Move Towards Commercial Phase Using Ripple",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/forty-seven-japanese-banks-move-towards-commercial-phase-using-ripple/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Seven Leading Banks Join Ripple's Global Network",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/seven-leading-banks-join-ripples-global-network/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "GME Remittance Joins RippleNet to Accelerate and Scale Payments from South Korea into Thailand",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/gme-remittance-joins-ripplenet-to-accelerate-and-scale-payments-from-south-korea-into-thailand/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Mercury to Boost Remittance Time and Money Savings to South Africa Using ODL",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/mercury-to-boost-remittance-time-and-money-savings-to-south-africa-using-odl/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Crypto Exchanges Can Future-Proof Their Financial Infrastructure in the Digital Asset Economy",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/how-crypto-exchanges-can-future-proof-their-financial-infrastructure-in-the-digital-asset-economy/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Three Insights on CBDC Solutions from Global Researchers",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/three-insights-on-cbdc-solutions-from-global-researchers/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Championing Blockchain and Crypto Utility with Ripple’s USD-backed Stablecoins",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/championing-blockchain-and-crypto-utility-with-ripples-usd-backed-stablecoin/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "American Express Joins RippleNet – Giving Visibility and Speed to Global Commercial Payments",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/american-express-joins-ripplenet-giving-visibility-and-speed-to-global-commercial-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop: Developing the XRP Ledger and the Future of Crypto Regulation in the US",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-developing-the-xrp-ledger-and-the-future-of-crypto-regulation-in-the-us/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "TechCrunch Founder Michael Arrington Launches $100M Crypto Fund with XRP",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/techcrunch-founder-michael-arrington-launches-worlds-largest-crypto-fund-xrp/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Building the Future of Financial Infrastructure with Blockchain and Digital Assets",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/building-the-future-of-financial-infrastructure-with-blockchain-and-digital-assets/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "BankDhofar Launches Mobile Banking Payments from Oman to India with RippleNet",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/bankdhofar-launches-mobile-banking-payments-from-oman-to-india-with-ripplenet/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Blockchain Can Power Future Cashless Payments",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/evolving-cashless-payment-systems/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop Ep. 28: Interoperability in Blockchain",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-ep-28-interoperability-in-blockchain/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "MoneyMatch Works With Ripple to Provide Cost-Effective Global Payments for SMEs in Malaysia",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/moneymatch-works-with-ripple-to-provide-cost-effective-global-payments-for-smes-in-malaysia/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Role of Blockchain and Digital Assets in Cross-Border Payments",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-role-of-blockchain-and-digital-assets-in-cross-border-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "CBDCs in the Americas: Implications, Opportunities and Adoption",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/cbdcs-in-the-americas-implications-opportunities-and-adoption/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Blockchain Stands to Change the World",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/blockchain-stands-to-change-the-world/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "TPBank Uses RippleNet to Drive Transparent Global Payments Between Vietnam and The World",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/tpbank-uses-ripplenet-to-drive-transparent-global-payments-between-vietnam-and-the-world/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Crypto Liquidity and the Future of Tokenization",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/crypto-liquidity-and-the-future-of-tokenization/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Ripple Utilizes XRP for Cross-Border Payments",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/how-ripple-utilizes-xrp-for-cross-border-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "3 Biggest Challenges of Rising Interest Rates on Global Businesses",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/3-biggest-challenges-of-rising-interest-rates-on-global-businesses/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Tokenized Treasuries Go Live on the XRPL: Ondo Finance’s OUSG Unlocks Institutional Access with Seamless Mint & Redemptions via Ripple’s RLUSD Stablecoin",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/tokenized-treasuries-go-live-on-the-xrpl/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple to Bring Blockchain Technology to Finastra’s Banking Customers",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-to-bring-blockchain-technology-to-finastras-banking-customers/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Swell 2018: How Blockchain Can Learn from eBay, the Original Digital Cross Border Payments Company",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/swell-2018-how-blockchain-can-learn-from-ebay-the-original-digital-cross-border-payments-company/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Brings the Benefits of On-Demand Liquidity to France and Sweden",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-brings-the-benefits-of-on-demand-liquidity-to-france-and-sweden/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Expanding Digital Asset Adoption Across the EU",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/eu-digital-asset-adoption/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Broadening Financial Inclusion in Africa through Crypto and Mobile Payments",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/broadening-financial-inclusion-in-africa-through-crypto-and-mobile-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Why Policy Regulation for Crypto in Korea is Key",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/why-policy-regulation-for-crypto-in-korea-is-key/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "A Win for Financial Inclusion in Africa",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/a-win-for-financial-inclusion-in-africa/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Digital Asset Custody in Action: Three Use Cases Driving Institutional Adoption",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/digital-asset-custody-in-action-three-use-cases-driving-institutional-adoption/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Race to (X)Change",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/race-to-xchange/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Power of Instant Remittances: RippleNet in Japan",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-power-of-instant-remittances-ripplenet-in-japan/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Paving a Compliant Path Forward: Ripple Closes Standard Custody Acquisition and Appoints Jack McDonald as Senior Vice President of Stablecoins",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/paving-a-compliant-path-forward-ripple-closes-standard-custody-acquisition-and-appoints-jack-mcdonald-as-senior-vice-president-of-stablecoins/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "A Conversation with James Wallis on the Promise and Potential of Digital Currencies",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/cbdcs-a-conversation-with-james-wallis-on-the-promise-and-potential-of-digital-currencies/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Fund Instant Cross-Border Payments With a Line of Credit From RippleNet",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/fund-instant-cross-border-payments-with-a-line-of-credit-from-ripplenet/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Q2 2019 XRP Markets Report",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/q2-2019-xrp-markets-report/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How XRP Enables Faster, Low-Cost Cross Exchange Transfers",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/how-xrp-enables-faster-low-cost-cross-exchange-transfers/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Supports Xendpay in Opening New Remittance Markets to Stay Ahead of the Competition",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-supports-xendpay-in-opening-new-remittance-markets-to-stay-ahead-of-the-competition/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Santander Becomes the First U.K. Bank to Use Ripple for Cross-Border Payments",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/santander-becomes-first-uk-bank-use-ripple-cross-border-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ten New Customers Join Ripple's Global Payment Network",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ten-new-customers-join-ripples-global-payment-network/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Rolls Out $300M RippleNet Accelerator Program to Grow Volume and XRP Utility",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-rolls-300m-ripplenet-accelerator-program-grow-volume-xrp-utility/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How We Are Further Decentralizing the XRP Ledger to Bolster Robustness for Enterprise Use",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/how-we-are-further-decentralizing-the-ripple-consensus-ledger-rcl-to-bolster-robustness-for-enterprise-use/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Cross-Border Payments: The Role of Data Standardization in Achieving Frictionless Payments",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/cross-border-payments-the-role-of-data-standardization-in-achieving-frictionless-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop: XLS-20 and Sustainability Through NFTs",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-xls-20-and-sustainability-through-nfts/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple-powered Instant Payment Services Now Live with Axis Bank, RAKBANK, and Standard Chartered",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-powered-instant-payment-services-now-live-axis-bank-rakbank-standard-chartered/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Why Real-Time Cross-Border Payments Are Poised To Breakthrough",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/why-real-time-cross-border-payments-are-poised-to-breakthrough/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "With Ripple, CROSS ENF Expands Quickly in Newly Opened Korean Remittance Market",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/with-ripple-coinone-transfer-expands-quickly-in-newly-opened-korean-remittance-market/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Pilots a Private Ledger for Central Banks Launching CBDCs",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-pilots-a-private-ledger-for-central-banks-launching-cbdcs/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Swell 2019: BeeTech is Saving Customers More Than $14 Million in Transaction Fees with RippleNet",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/swell-2019-beetech-is-saving-customers-more-than-14-million-in-transaction-fees-with-ripplenet/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Stablecoins for Payments: Faster, Lower Cost Cross-Border Transactions",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/stablecoin-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Building Blocks of Institutional DeFi on XRP Ledger",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-building-blocks-of-institutional-defi-on-xrp-ledger/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How XRP Compares to BTC and ETH",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/xrp-compares-btc-eth/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Liquidity Explained",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/liquidity-explained/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Australia Proposes a Unique Approach to Digital Asset Regulation",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/australia-proposes-a-unique-approach-to-digital-asset-regulation/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "An Accelerated Shift to Instant Payments Across Europe",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/an-accelerated-shift-to-instant-payments-across-europe/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Emerging Tokenized Deposit Services will Transform Global Commerce",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/how-emerging-tokenized-deposit-services-will-transform-global-commerce/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Partnering with Bitpay",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/partnering-with-bitpay/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Bhutan Advances Financial Inclusion and Sustainability with Ripple’s CBDC Solution",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/bhutan-advances-financial-inclusion-and-sustainability-with-ripples-cbdc-solution/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Liquidity Hub: Our B2B Crypto Liquidity API Solution",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/liquidity-hub-our-b2b-crypto-liquidity-api-solution/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Apex 2025: Meet the Visionaries Redefining Blockchain and Finance",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/apex-2025-speakers/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Republic of Palau Partners with Ripple to Develop Digital Currency Strategy",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/republic-of-palau-partners-with-ripple-to-develop-digital-currency-strategy/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Helps Sentbe Increase Financial Inclusion for Migrants in Korea with More Efficient Remittances",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-helps-sentbe-increase-financial-inclusion-for-migrants-in-korea-with-more-efficient-remittances/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Enterprise Applications of Crypto Liquidity",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/enterprise-applications-of-crypto-liquidity/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple’s Product Suite is Growing",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripples-product-suite-growing/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Internet of Value: What It Means and How It Benefits Everyone",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-internet-of-value-what-it-means-and-how-it-benefits-everyone/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Expanding Crypto Innovation",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/expanding-crypto-innovation-ripple/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Introducing Permissioned DEX on the XRP Ledger: Unlocking Institutional Access to DeFi",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/unlocking-institutional-access-to-defi-on-the-xrp-ledger/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Q1 2019 XRP Markets Report",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/q1-2019-xrp-markets-report/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Why Institutional Crypto & Digital Asset Custody is the Next Evolution of Crypto Exchanges",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/why-institutional-crypto-custody-is-the-next-evolution-of-crypto-exchanges/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "David Schwartz Makes the Case for Blockchain in Payments at Money20/20 USA",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/david-schwartz-makes-the-case-for-blockchain-in-payments-at-money20-20-usa/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Receives New York’s First BitLicense for an Institutional Use Case of Digital Assets",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-receives-new-yorks-first-bitlicense-institutional-use-case-digital-assets/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "European Payments Council: Ripple for Inter-bank Payments",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/european-payments-council-ripple-for-inter-bank-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "CBDCs: Transaction Efficiency and Economic Growth",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/cbdcs-transaction-efficiency-and-economic-growth/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Paydek Expands Footprint to Latin America and Africa Through RippleNet",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/paydek-expands-footprint-to-latin-america-and-africa-through-ripplenet/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Insights",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-inherently-decentralized-nature-of-xrp-ledger/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Crypto Can Enable E-Commerce and Merchant Payments",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/how-crypto-can-enable-e-commerce-and-merchant-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Building Brazil’s Digital Credit Market: VERT Expands Tokenized Operations on XRPL",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/vert-expands-tokenized-operations-on-xrpl/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Calling All Creators: Ripple Launches $250M Creator Fund",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/calling-all-creators-ripple-launches-250m-creator-fund/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Partners with Ria Money Transfer to Power Instant Global Payments",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-partners-with-ria-money-transfer-to-power-instant-global-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Asset Tokenization Today and Tomorrow",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/asset-tokenization-today-and-tomorrow/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "XRPL EVM Sidechain Mainnet is Live: Smart Contracts Meet XRP Reliability",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/xrpl-evm-sidechain-mainnet-is-live/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The XRP Ledger: Fostering Industry Performance and Innovation",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-xrp-ledger-fostering-industry-performance-and-innovation/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Local Banks Can Win the Race to Support Small Business Payments",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/how-local-banks-can-win-the-race-to-support-small-business-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Enhances CBDC Platform",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-enhances-cbdc-platform/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "It’s Prime Time: Ripple Closes Hidden Road Acquisition to Bring Prime Brokerage into the Digital Age",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-closes-hidden-road-acquisition/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop: NFTs on XRP Ledger, Diversity & Inclusion Initiatives and Growth in APAC",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-nfts-diversity-inclusion-growth-in-apac/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop: Growing Crypto Liquidity, Banner Year for RippleNet and Ripple Liquidity Hub",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-growing-crypto-liquidity/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Leading the Way on Global Crypto and FinTech Sustainability",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/leading-the-way-on-global-crypto-and-fintech-sustainability/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "TransferGo Partners With Ripple to Offer Global Real-Time Payments Everywhere to Everyone",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/transfergo-partners-with-ripple-to-offer-global-real-time-payments-everywhere-to-everyone/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Payments Reaches New Heights",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-payments-reaches-new-heights/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Siam Commercial Bank Drives Innovation and Customer Growth With Help From Ripple",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/siam-commercial-bank-drives-innovation-and-customer-growth-with-help-from-ripple/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "What's Real About Crypto?",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/whats-real-about-crypto/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ensuring That Our Digital Future Is a Sustainable One",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ensuring-that-our-digital-future-is-a-sustainable-one/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Ecosystem Expands to 7 Countries in Latin America",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-ecosystem-expands-to-7-countries-in-latin-america/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Stand is Finally Out of Tacos",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-stand-is-finally-out-of-tacos/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Banks Can Tap into the Digital Asset Custody Opportunity",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/how-banks-can-tap-into-the-digital-asset-opportunity/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Why We Settle: Global Payments Should Be Fast and Cost-Effective",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/why-we-settle-global-payments-should-be-fast-and-cheap/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "MENA: Leapfrogging Towards a Digital Currency Future",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/leapfrogging-towards-a-digital-currency-future/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop: Highlights From the Inaugural UBRI Connect and Xpring Hackathon",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-drop-highlights-from-the-inaugural-ubri-connect-and-xpring-hackathon/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Digital Asset Custody Enables Global Onchain Finance",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/digital-asset-custody-tokenization/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Finance Leaders Believe Crypto is Reshaping Payments",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/how-finance-leaders-believe-crypto-is-reshaping-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop: Machine Learning on RippleNet, Developers Building on the XRPL & CBDCs on the XRP Ledger",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-machine-learning-on-ripplenet-developers-building-on-the-xrpl-cbdcs-on-the-xrp-ledger/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "A Vision for Federated Sidechains on the XRP Ledger",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/a-vision-for-federated-sidechains-xrp-ledger/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "International Payments Specialist Mercury FX Uses Ripple to Access Inaccessible Markets",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/international-payments-specialist-mercury-fx-uses-ripple-to-access-inaccessible-markets/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Expanding Programmability on the XRP Ledger",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/expanding-programmability-on-the-xrp-ledger/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Open Banking on the Rise in North America",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/open-banking-on-the-rise-in-north-america/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Stable, Transparent, and Trusted: The Opportunity of Stablecoins in Global Finance",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/stable-transparent-and-trusted-the-opportunity-of-stablecoins-in-global-finance/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Hires Former Business Director at SWIFT gpi Marjan Delatinne",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-hires-former-business-director-swift-gpi-marjan-delatinne/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "National Bank of Egypt and LuLu International Exchange Connect Through RippleNet to Elevate Remittance Experience into Egypt",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/national-bank-of-egypt-and-lulu-international-exchange-connect-through-ripplenet-to-elevate-remittance-experience-into-egypt/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "XRP Ledger Decentralizes Further With Expansion to 55 Validator Nodes",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/xrp-ledger-decentralizes-expansion-55-validator-nodes/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Introducing the Ripple and XRP Video Series",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/introducing-the-ripple-and-xrp-video-series/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Blockchain and Crypto in Payments: Transforming the Way Money Moves",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/blockchain-and-crypto-in-payments-transforming-the-way-money-moves/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Announces Strategic Partnership with Money Transfer Giant, MoneyGram",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-announces-strategic-partnership-with-money-transfer-giant-moneygram/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "5 Reasons You Can’t Miss Apex 2025 in Singapore",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/apex-2025-singapore/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Singapore’s FOMO Pay Turns to Ripple for Crypto-Enabled Treasury Management",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/singapores-fomo-pay-turns-to-ripple-for-crypto-enabled-treasury-management/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Unlocking Financial Inclusion with CBDCs",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/unlocking-financial-inclusion-with-cbdcs/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Securing the UK’s Competitiveness in Crypto-Asset Regulation",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/uk-crypto-asset-regulation/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "CBDCs: From the “Hype” to the “How” of Making Financial Inclusion a Reality - Part 2",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/cbdcs-from-the-hype-to-the-how-of-making-financial-inclusion-a-reality-part-2/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Building a More Sustainable, Scalable, and Accessible Future for NFTs with XRPL",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/building-a-more-sustainable-scalable-and-accessible-future-for-nfts-with-xrpl/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Live Transaction: Santander’s One Pay FX",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/live-transaction-santanders-onepay-fx/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Chris Larsen Reflects on Disruption, Regulation and the Internet of Value at Money20/20",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/chris-larsen-reflects-on-disruption-regulation-and-the-internet-of-value-at-money20-20/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Piecing Together Latin America’s Fractured Treasury Flows",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/piecing-together-latin-americas-fractured-treasury-flows/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "2023 New Value Report: Top 5 Crypto Trends in Business and Beyond",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/2023-new-value-report-top-5-crypto-trends-in-business-and-beyond/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Fully Licensed to Provide Digital Payment Token Services in Singapore",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-fully-licensed-to-provide-digital-payment-token-services-in-singapore/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop: Digital Acceleration, Developer Communities and U.S. Policy",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-digital-acceleration-developer-communities-and-us-policy/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "A Greener Future for Crypto and Blockchain",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/a-greener-future-for-crypto-and-blockchain/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "It's Never Been Easier to Access and Store XRP",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/its-never-been-easier-to-access-and-store-xrp/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Swell 2018: Wrapping Up a Historic Year for Ripple",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/swell-2018-wrapping-up-a-historic-year-for-ripple/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Tokenization Revolution",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-tokenization-revolution/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "5 Digital Asset Trends in the Americas",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/5-digital-asset-trends-in-the-americas/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Top Cross-Border & Stablecoin Payment Providers in 2025",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/top-stablecoin-payment-providers/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Driving Global Payments Volume with Blockchain",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/driving-global-payments-volume-with-blockchain/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Privacy, Scale, and the Future of Blockchain Finance",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/privacy-scale-and-the-future-of-blockchain-finance/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Crypto Interoperability: Why Global Regulatory Convergence is Key to Stablecoin Fungibility",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/crypto-interoperability-why-global-regulatory-convergence-is-key-to-stablecoin-fungibility/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Insights",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/how-blockchain-can-supercharge-b2b-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Budget 2025: Seizing the Opportunity of Digital Assets",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/budget-2025-seizing-the-opportunity-of-digital-assets/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "CEO Brad Garlinghouse Talks Internet of Value and Customer Traction at Swell 2018",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ceo-brad-garlinghouse-talks-internet-of-value-and-customer-traction-at-swell-2018/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Expands Academic Collaboration with New Advisory Council, University of San Francisco Partnership and UBRI Renewals in RLUSD",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-expands-academic-collaboration-with-usf-partnership-and-ubri-renewals-in-rlusd/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Bridging the Gap: Public-Private Collaboration in Digital Asset Innovation",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/bridging-the-gap-public-private-collaboration-in-digital-asset-innovation/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "ICO=IPO: Why the SEC Is Right to Regulate Initial Coin Offerings",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/icoipo-sec-right-regulate-initial-coin-offerings/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Beyond Proof of Work: the XRPL Consensus Solution",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/beyond-proof-of-work-the-xrpl-consensus-solution/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Swell 2019: How bKash Makes Banking Accessible to 36 Million in Bangladesh",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/swell-2019-how-bkash-makes-banking-accessible-to-36-million-in-bangladesh/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Don't Believe All the Hype 2: The Limitations of the Bitcoin Blockchain",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/dont-believe-all-the-hype-2-the-limitations-of-the-bitcoin-blockchain/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Payments Improved InstaReM and BeeTech’s Customer Experience",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/how-payments-improved-instarem-and-beetechs-customer-experience/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Insights from Ripple’s Trends in Regional Payments Report",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/insights-from-ripples-trends-in-regional-payments-report/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Building Liquidity Hub to Meet Business Needs",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/building-liquidity-hub-to-meet-business-needs/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "XRP Community Comes Together for Blockchain Week",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/xrp-community-comes-together-for-blockchain-week/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Ripple Applies Blockchain Technology to Solve Payment Reconciliation Challenges",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/how-ripple-applies-blockchain-technology-to-solve-payment-reconciliation-challenges/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Future of Central Bank Digital Currency",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-future-of-central-bank-digital-currency/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Future Proof: Digitizing Singapore Banking for Cross-border Payments",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/future-proof-digitizing-singapore-banking-for-cross-border-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Why Unifying Payments Infrastructure Will Boost Financial Inclusion",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/why-unifying-payments-infrastructure-will-boost-financial-inclusion/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Facts & Fiction: Debunking XRP Ledger Misconceptions",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/debunking-the-myths-what-is-xrpl/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple’s Mission in Action",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripples-mission-in-action/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "CBDCs: The Future of Fiat",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/cbdcs-the-future-of-fiat/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Businesses Can Meet Rising Consumer Demand for Crypto",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/how-businesses-can-meet-rising-consumer-demand-for-crypto/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Digital Asset Custody: Building Institutional Resilience, Compliance, and Scaled",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/digital-asset-custody-building-institutional-resilience-compliance-and-scale/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Evolution of On-Demand Liquidity: Corporate Adoption of Crypto-Enabled Payments",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-evolution-of-on-demand-liquidity-corporate-adoption-of-crypto-enabled-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Our Investment in Bitso",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/our-investment-in-bitso/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Southeast Asia’s Perfect Payments Storm",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/southeast-asias-perfect-payments-storm/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "NFT Partner Spotlight: CrossTower",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/nft-partner-spotlight-crosstower/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Partnering with Mintable",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/partnering-with-mintable/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Europe’s Next Growth Engine: Digital Assets and the Future of EU Competitiveness",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/digital-assets-and-the-future-of-eu-competitiveness/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Back to the Future: An Interview with David Schwartz and Stefan Thomas",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/back-to-the-future-an-interview-with-david-schwartz-and-stefan-thomas/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Bitso and Ripple Are Delivering Friction-Free Exchange Across Latin America",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/bitso-and-ripple-are-delivering-friction-free-exchange-across-latin-america/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "From Immobilization to Tokenization: Why Special Purpose Vehicles Are a Bridge—Not the Destination",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/from-immobilization-to-tokenization-why-special-purpose-vehicles-are-a-bridge-not-the-destination/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "CBDCs: From the \"Hype\" to the \"How\" of Making Financial Inclusion a Reality - Part 1",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/cbdcs-from-the-hype-to-the-how-of-making-financial-inclusion-a-reality-part-1/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "ISO 20022: Shaping the Future of Cross-Border Payments",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/iso-20022-shaping-the-future-of-cross-border-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Tokenization: The Future of Asset Ownership Beyond ETFs and REITs",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/tokenization-the-future-of-asset-ownership-beyond-etfs-and-reits/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Combines Forces with Fortress Trust to Power Web3 Infrastructure",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-combines-forces-with-fortress-trust-to-power-web3-infrastructure/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Navigating the Legal Terrain Around Staking Services",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/navigating-the-legal-terrain-around-staking-services/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "RippleNet Growth: Announcing More Than 300 Customers",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripplenet-growth-announcing-more-than-300-customers/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Tapping into the Toronto Blockchain Community with UBRI",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/tapping-into-the-toronto-blockchain-community-with-ubri/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Can Crypto Evolve Brand Rewards and Loyalty?",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/how-can-crypto-evolve-brand-rewards-and-loyalty/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "xVia Opens New Doors in Emerging Markets",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/xvia-opens-new-doors-in-emerging-markets/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple’s Long-Term Commitment to Blockchain Innovation in APAC",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripples-long-term-commitment-to-blockchain-innovation-in-apac/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Welcomes Sendi Young as Managing Director of Europe",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-welcomes-sendi-young-as-managing-director-of-europe/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple and Its Executives Proud to Support America’s Public Schools with $29 Million XRP Donation to DonorsChoose.org",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-executives-proud-support-americas-public-schools-29-million-xrp-donation-donorschoose-org/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Creating a More Inclusive Financial System With Crypto",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/creating-a-more-inclusive-financial-system-with-crypto/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Diversity in Crypto and Web3:  A Discussion with Brazil’s Tech Community",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/diversity-in-crypto-and-web3-a-discussion-with-brazils-tech-community/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Acquires 40% Stake in Asia’s Leading Cross-Border Payments Specialist, Tranglo",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-acquires-40-stake-in-asias-leading-cross-border-payments-specialist-tranglo/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Impact Partner Spotlight: Mercy Corps Ventures",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-impact-partner-spotlight-mercy-corps-ventures/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "What’s at Stake for the U.S. When It Comes to Digital Asset Regulation",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/whats-at-stake-for-the-u-s-when-it-comes-to-digital-asset-regulation/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Why Sustainability Is Essential for the Future of Money",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/why-sustainability-is-essential-for-the-future-of-money/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "XRPL EVM Sidechain: Enhancing Interoperability with Axelar Bridge",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/xrpl-evm-sidechain-enhancing-interoperability-with-axelar-bridge/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "XRP is Not a Security: Ripple’s Landmark Victory in SEC Lawsuit",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/xrp-is-not-a-security-ripples-landmark-victory-in-sec-lawsuit/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Xpring SDK Grows Up",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/xpring-sdk-more-than-just-xrp-2/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "CIMB Group Joins RippleNet to Power Instant Payments Across ASEAN",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/cimb-group-joins-ripplenet-to-power-instant-payments-across-asean/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop - Episode 15",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-episode-15/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Enabling Better Treasury & NFT Experiences with Supermojo and Liquidity Hub",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/enabling-better-treasury-nft-experiences-with-supermojo-and-liquidity-hub/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Swell 2018: Siam Commercial Bank Seeks a Payments Vendor, Finds a Business Partner in Ripple",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/swell-2018-siam-commercial-bank-seeks-a-payments-vendor-finds-a-business-partner-in-ripple/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "SME Cross-Border Payments: A Growth Opportunity for Banks",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/sme-cross-border-payments-a-growth-opportunity-for-banks/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "MPC and HSM for Key Management Part 1: Demystifying Technology Options for Digital Asset Custody",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/mpc-and-hsm-for-key-management-part-1-demystifying-technology-options-for-digital-asset-custody/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "XRP: A Preferred Base Currency for Arbitrage Trading",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/xrp-a-preferred-base-currency-for-arbitrage-trading/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "RippleNet Now Reaches 40 Countries Improving Remittances and SME Payments",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripplenet-expands-to-40-countries-improving-remittances-and-sme-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple’s Women in Blockchain: Shae Wang on Bringing Data Science to Blockchain",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripples-women-in-blockchain-shae-wang-on-bringing-data-science-to-blockchain/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Selected to Participate in the Bank of England FinTech Accelerator",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-selected-to-participate-in-the-bank-of-england-fintech-accelerators-exploration-of-the-use-of-blockchain-for-global-rtgs/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Siam Commercial Bank Pioneers RippleNet’s “Multi-hop” Feature",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/siam-commercial-bank-pioneers-ripplenets-multi-hop-feature/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple and CGI Team Up",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-and-cgi-team-up/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Bain's David Gunn: Solving Banking's Centuries-Old Problems",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/bains-david-gunn-solving-bankings-centuries-old-problems/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Takes on the Crypto Custody Market with Metaco",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-takes-on-the-crypto-custody-market-with-metaco/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Q3 2017 XRP Markets Report",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/q3-2017-xrp-markets-report/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Discussing Trends in Global Payments at the GCC Financial Forum",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/discussing-trends-in-global-payments-at-the-gcc-financial-forum/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "It’s Now Faster and Easier to Send Money Between Japan and Thailand",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/its-now-faster-and-easier-to-send-money-between-japan-and-thailand/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Blockchain Empowers Women Worldwide",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/blockchain-empowers-women-worldwide/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Sumitomo Mitsui Banking Corporation and Japan Post Bank Join SBI Ripple Asia’s Bank Consortium",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/sumitomo-mitsui-banking-corporation-and-japan-post-bank-join-sbi-ripple-asias-bank-consortium/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Layer 3 Is for Interoperability",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/layer-3-is-for-interoperability/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "50 Years of Earth Day: A Look at the Sustainability of Currency",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/50-years-of-earth-day-a-look-at-the-sustainability-of-currency/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Opportunity Knocking: Banks as Digital Asset Custodians",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/opportunity-knocking-banks-as-digital-asset-custodians/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How the U.S. and EU Central Banks View the Future of CBDCs",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/how-the-us-and-eu-central-banks-view-the-future-of-cbdcs/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "2024 Ripple Impact Report: Catalyzing Impact with Blockchain",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/2024-ripple-impact-report-catalyzing-impact-with-blockchain/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Companies Can Modernize Treasury Management",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/how-companies-can-modernize-treasury-management/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "5 Crypto Myths No Business Leader Should Believe",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/5-crypto-myths-no-business-leader-should-believe/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop – Episode 13",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-episode-13/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "What the UK-US Transatlantic Taskforce for Markets of the Future Means for the Crypto Industry",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/what-the-uk-us-transatlantic-taskforce-for-markets-of-the-future-means-for-the-crypto-industry/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Welcome to Xpring",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/welcome-to-xpring/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Centigrade Powers the Next Evolution in Carbon Markets",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/centigrade-powers-the-next-evolution-in-carbon-markets/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Partners with Crypto Facilities for XRP Derivatives",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-partners-with-crypto-facilities-for-xrp-derivatives/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Joins the Digital Pound Foundation: Designing a Path for a CBDC-Forward Future",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-joins-the-digital-pound-foundation-designing-a-path-for-a-cbdc-forward-future/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "President Bill Clinton and Counting Crows Headline Swell 2018",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/president-bill-clinton-and-counting-crows-headline-swell-2018/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Impact Pilot: Transforming Agricultural Finance on the XRP Ledger",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-impact-pilot-transforming-agricultural-finance-on-the-xrp-ledger/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "PNC Bank Embraces Blockchain and Joins RippleNet",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/pnc-bank-embraces-blockchain-and-joins-ripplenet/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Sunsetting RippleX.io",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/sunsetting-ripplex-io/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Making an Impact with the Asian at Ripple Community",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/making-an-impact-with-the-asian-at-ripple-community/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "UBRI Campus Collaborations: Exploring the Future of Blockchain Education with Cornell University",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ubri-campus-collaborations-exploring-the-future-of-blockchain-education-with-cornell-university/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "6 Key Tenets of Institutional Digital Asset Custody",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/6-key-tenets-of-institutional-digital-asset-custody/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Global Stablecoin Race is On",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-global-stablecoin-race-is-on/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Swell 2018: How Banco Santander Launched a Payment App for Millions",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/swell-2018-how-banco-santander-launched-a-payment-app-for-millions/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Xpring at XRP Meetup Japan",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/xpring-at-xrp-meetup-japan/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "HackSC 2021 in Review",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/hacksc-2021-in-review/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "On Campus: University College of London Helps Build Trust in the Internet of Value",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/on-campus-university-college-of-london-helps-build-trust-in-the-internet-of-value/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Q2 2018 XRP Markets Report",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/q2-2018-xrp-markets-report/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Global Payments Shouldn’t Be Stressful: Joyce’s Story",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/global-payments-shouldnt-be-stressful-joyces-story/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Korea’s Coinone Transfer Joins RippleNet",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/koreas-coinone-transfer-joins-ripplenet/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How MiCA and European Digital Asset Regulation are Paving the Way for Institutional Adoption",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/how-mica-and-european-digital-asset-regulation-are-paving-the-way-for-institutional-adoption/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Q3 2018 XRP Markets Report",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/q3-2018-xrp-markets-report/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Anchorage Adds Support for XRP",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/anchorage-adds-support-for-xrp/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "NFT Expansion: Form and Function",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/nft-expansion-form-and-function/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "A First Look: How Financial Intermediaries Can Integrate Crypto",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/a-first-look-how-financial-intermediaries-can-integrate-crypto/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "National Commercial Bank of Saudi Arabia Joins RippleNet",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/national-commercial-bank-of-saudi-arabia-joins-ripplenet/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Deepens Roots in APAC by Obtaining In-Principle Regulatory Approval in Singapore",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-deepens-roots-in-apac-by-obtaining-in-principle-regulatory-approval-in-singapore/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Growing Support for an XRP Symbol",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/growing-support-xrp-symbol/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Catalytic Role of Crypto and Blockchain in Climate Change",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-catalytic-role-of-crypto-and-blockchain-in-climate-change/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Unveiling New Ripple Fund: Accelerating Innovation on the XRP Ledger in Japan and Korea",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/unveiling-new-ripple-fund-accelerating-innovation-on-the-xrp-ledger-in-japan-and-korea/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Understanding User Experience in Payment Reconciliation",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/understanding-user-experience-in-payment-reconciliation/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Investing in Towo Labs",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/investing-in-towo-labs/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Introduces the University Blockchain Research Initiative",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-introduces-the-university-blockchain-research-initiative/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Doubling Down on XRPL Labs",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/doubling-down-on-xrpl-labs/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple API Documentation: ‘Try it’ Before You Buy It",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-api-documentation-try-it-before-you-buy-it/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "On Campus: University of Kansas Emphasizes Interdisciplinary Blockchain Study for Budding Entrepreneurs",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/on-campus-university-of-kansas-emphasizes-interdisciplinary-blockchain-study-for-budding-entrepreneurs/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "DZ BANK’s Digital Asset Custody Solution Goes Live",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/dz-banks-digital-asset-custody-solution-goes-live/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Alexis Ohanian, David Schwartz & More to Keynote Apex",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/alexis-ohanian-david-schwartz-more-to-keynote-apex/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple and R3 Team Up with 12 Banks to Trial XRP for Cross-Border Payments",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-and-r3-team-up-with-12-banks-to-trial-xrp-for-cross-border-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "What’s the Deal with NFTs?",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/whats-the-deal-with-nfts/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Exploring Home Equity Lending and Settlement with CBDCs",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/exploring-home-equity-lending-and-settlement-with-cbdcs/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Cross-Border Payments Journey",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/cross-border-payments-journey/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Partnering with Forte",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/partnering-with-forte/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Digitization Can Boost Financial Resilience for People in Poverty",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/how-digitization-can-boost-financial-resilience-for-people-in-poverty/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Open Payments Coalition Opens More Doors for Developers",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/open-payments-coalition-opens-more-doors-for-wallets-exchanges-and-developers/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop Ep. 30: Towards Net Zero with Carbon Markets",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-episode-30-ripple-impact/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Latin America: Ditching Cash and Finding Crypto",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/latam-low-interoperability-highlights-cryptos-big-potential/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Fidor: Building the Bank of Tomorrow With Ripple",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/fidor-building-the-bank-of-tomorrow-with-ripple/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "UBRI Expands To New Global Markets With More Than 35 University Partners",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ubri-expands-to-new-global-markets-with-nearly-40-university-partners/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Blockchain-Powered Carbon Markets Combat Climate Change",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/how-blockchain-powered-carbon-markets-combat-climate-change/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Leadership Front and Center at Money20/20",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-leadership-front-and-center-at-money20-20/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Mojaloop: Creating a More Financially Inclusive Future",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/mojaloop-creating-a-more-financially-inclusive-future/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Quantum Computing's Impact on Blockchain: Insights from Professor Massimiliano Sala",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/Quantum-Computing's-Impact-on-Blockchain-Insights-from-Professor-Massimiliano-Sala/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Swell 2019: Dr. Raghuram Rajan on Enabling Financial Inclusion with Blockchain and Digital Assets",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/swell-2019-dr-raghuram-rajan-enabling-financial-inclusion-with-blockchain-and-digital-assets/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Unlocking Innovation in Japan: Ripple Partners with Web3 Salon to Support the Next Wave of Digital Asset Startups",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/unlocking-innovation-in-japan/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Labs Signs First Two US Banks",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-labs-signs-first-two-us-banks/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Appoints Warren Jenson to Board of Directors",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ripple-appoints-warren-jenson-to-board-of-directors/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Block Stars: Why Mainstream Consumers and Enterprises are Joining the Blockchain",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/block-stars-why-mainstream-consumers-and-enterprises-are-joining-the-blockchain/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Investing in Bolt Labs",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/investing-in-bolt-labs/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "On Campus: Stanford University Cryptography Professor Enables Privacy and Trust on Public Blockchains",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/on-campus-stanford-university-cryptography-professor-enables-privacy-and-trust-on-public-blockchains/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "MPC and HSM for Key Management Part 2: Digital Asset Custody Design Considerations",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/mpc-and-hsm-for-key-management-part-2-digital-asset-custody-design-considerations/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Introducing Ripple Price - Ripple Labs’ iOS App for Real-time XRP Pricing",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/introducing-ripple-price-ripple-labs-ios-app-for-real-time-xrp-pricing/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Convergence of Traditional Finance with Crypto",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/the-convergence-of-traditional-finance-with-crypto/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Academia, Take the Wheel: UBRI Enters Its Sophomore Year in High Gear",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/ubri-enters-its-sophomore-year-in-high-gear/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Women in Blockchain: Yana Novikova Gets it Done",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/women-in-blockchain-yana-novikova-gets-it-done/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Forte, Coil Join Apex Speaker Lineup",
+    "relevance": "🟡 中度相关",
+    "source_url": "https://ripple.com/insights/forte-coil-join-apex-speaker-lineup/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop - Episode 3",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/ripple-drop-episode-3/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Apex 2022: Meet the Keynote Speakers",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/apex-2022-meet-the-keynote-speakers/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Cryptocurrency Sustainability: The Path Forward",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/cryptocurrency-sustainability-the-path-forward/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Difference Between Ripple and XRP",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/difference-ripple-xrp/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Fostering Blockchain Innovation at HBCUs with UBRI",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/fostering-blockchain-innovation-at-hbcus-with-ubri/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Unlocking Liquidity in the Tokenized Economy - Part 3",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/unlocking-liquidity-in-the-tokenized-economy-part-3/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Fintech as a Force for Good: 2022 Ripple Impact Report",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/fintech-as-a-force-for-good-2022-ripple-impact-report/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Q3 2023 XRP Markets Report",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/q3-2023-xrp-markets-report/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Apex 2021: The XRP Ledger Developer Event",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/apex-2021-the-xrp-ledger-developer-event/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Supporting the Next Generation of European Blockchain and Crypto Leaders with UBRI",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/supporting-the-next-generation-of-european-blockchain-and-crypto-leaders-with-ubri/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Claiming Place, On-Chain: A Blockchain Art Collaboration at the University of Kansas",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/blockchain-art-collaboration-at-the-university-of-kansas/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "GBI Integration Allows Ripple Users to Trade, Send, and Spend Gold",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/gbi-integration-allows-ripple-users-to-trade-send-and-spend-gold/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Raising the Bar: Reporting on Volume and Sales of XRP",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/raising-the-bar-reporting-on-volume-and-sales-of-xrp/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop - Episode 2",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-episode-2/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Unlocking Innovation: The Evolution of Ripple’s XRPL Community Support Programs",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/unlocking-innovation-the-evolution-of-ripples-xrpl-community-support-programs/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Welcome COO Brad Garlinghouse to Ripple Labs",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/welcome-brad-garlinghouse-to-ripple-labs/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Schwartz and Thomas on ILP, XRP and Discovering Bitcoin on StumbleUpon",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/schwartz-and-thomas-on-ilp-xrp-and-discovering-bitcoin-on-stumbleupon/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Appoints Former Treasurer of the United States Rosie Rios to Board of Directors and Kristina Campbell as CFO",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/ripple-appoints-former-treasurer-of-the-united-states-rosie-rios-to-board-of-directors-and-kristina-campbell-as-cfo/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "LatinX and Women Empowerment Through Leadership",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/latinx-and-women-empowerment-through-leadership/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Power Cross-Border Payments with Crypto",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/power-cross-border-payments-with-crypto/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Utility-Based NFTs: Solving Real-World Problems in Carbon Markets",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/utility-based-nfts-solving-real-world-problems-in-carbon-markets/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Save the Date: Apex Returns for Second Year",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/save-the-date-apex-returns-for-second-year/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Reflecting on Apex 2022",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/reflecting-on-apex-2022/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Examining the Regulatory Outlook for Digital Assets",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/examining-the-regulatory-outlook-for-digital-assets/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Celebrating Five Years of UBRI",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/celebrating-five-years-of-ubri/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "On Campus: Professor Cesare Fracassi on University of Texas Austin’s Expanding Blockchain Initiative",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/on-campus-professor-cesare-fracassi-on-university-of-texas-austins-expanding-blockchain-initiative/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Exploring the Impact of Zero-Knowledge Proofs with Professor Hyunok Oh",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/exploring-the-impact-of-zero-knowledge-proofs-with-professor-hyunok-oh/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The World Economic Forum’s Sheila Warren Keynotes Ripple Swell Global 2020",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/the-world-economic-forums-sheila-warren-keynotes-ripple-swell-global-2020/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Continuing Momentum for Enterprise Crypto Infrastructure",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/continuing-momentum-for-enterprise-crypto-infrastructure/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "새로운 리플 펀드 출시: 일본과 한국의 XRP 레저 기반 혁신 가속화",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/unveiling-new-ripple-fund-ko/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop - Episode 4",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/ripple-drop-episode-4/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Mercy Corps: Leveraging the Potential of Fintech To Accelerate Financial Inclusion in Emerging Markets",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/mercy-corps-leveraging-the-potential-of-fintech-to-accelerate-financial-inclusion-in-emerging-markets/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Crypto Solutions Are Driving Real Business Value",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/how-crypto-solutions-are-driving-real-business-value/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Genesis of Swell by Ripple",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/the-genesis-of-swell-by-ripple/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Driving Crypto Innovation Through Top Engineering Talent in Canada",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/driving-crypto-innovation-through-top-engineering-talent-in-canada/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "UBRI On Campus: Rutgers Law School Looks to Reform Fintech Regulation",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/ubri-on-campus-rutgers-law-school-looks-to-reform-fintech-regulation/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Why Monica Long Looks to the Power of Communities to Create a More Inclusive World",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/why-monica-long-looks-to-the-power-of-communities-to-create-a-more-inclusive-world/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "CBDCs Unlock Endless Fiscal Policy Options",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/cbdcs-unlock-endless-fiscal-policy-options/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Block Stars: How Sustainable Blockchains Will Boost Adoption",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/block-stars-how-sustainable-blockchains-will-boost-adoption/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Policy Framework for Digital Assets in India",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/policy-framework-for-digital-assets-in-india/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop - Episode 14",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-episode-14/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "UBRI Welcomes First University Partners in Africa, UAE and Iceland, Drives CBDC Research Forward",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/ubri-welcomes-first-university-partners-in-africa-uae-and-iceland-drives-cbdc-research-forward/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "NFT Partner Spotlight: Ethernal Labs",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/nft-partner-spotlight-ethernal-labs/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Why Deep Liquidity Is the Key to Institutional Investment in Blockchain",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/why-deep-liquidity-is-the-key-to-institutional-investment-in-blockchain/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop – Episode 12",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-episode-12/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "LATAM: La interoperabilidad reducida determina el gran potencial de las criptomonedas",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/latam-la-interoperabilidad-reducida-determina-el-gran-potencial-de-las-criptomonedas/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "SEC Will Drop Appeal in XRP Case: Brad Garlinghouse on Ripple's Historic Victory",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/ripple-ceo-brad-garlinghouse-on-xrp-victory/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Banco Rendimento Runs on RippleNet Cloud",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/banco-rendimento-runs-on-ripplenet-cloud/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Former State Department Official Anja Manuel Joins Ripple’s Board of Directors",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/former-state-department-official-anja-manuel-joins-ripples-board-directors/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Chris Larsen on the Internet of Value",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/chris-larsen-on-the-internet-of-value/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Driving Bold Innovation in APAC: Fiona Murray Lives It",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/driving-bold-innovation-in-apac-fiona-murray-lives-it/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "NFT.NYC 2022 Recap: Breaking the Boys Club Culture in Crypto",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/nftnyc-2022-recap-breaking-the-boys-club-culture-in-crypto/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Financial Inclusion Can Generate $380 Billion in Revenues for Banks",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/financial-inclusion-can-generate-380-billion-in-revenues-for-banks/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Partners with Tipping Point to Improve Economic Mobility for Bay Area Workers and Families",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/ripple-partners-with-tipping-point-to-improve-economic-mobility-for-bay-area-workers-and-families/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Our Open Letter to Congress",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/open-letter-to-congress/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Investing in Communities with Stephen and Ayesha Curry’s Eat. Learn. Play.",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/investing-in-communities-with-stephen-and-ayesha-currys-eat-learn-play/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Decode/Code Challenge Ignites Toronto Engineers",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/codedecode-challenge-ignites-toronto-engineers/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "A Culture of Giving",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/a-culture-of-giving/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Women in Blockchain: Emi Yoshikawa’s Global Influence",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/women-in-blockchain-emi-yoshikawas-global-influence/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple and Raising Malawi Launch Campaign to Sponsor Children in Need",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/ripple-and-raising-malawi-launch-campaign-to-sponsor-children-in-need/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Raising the Bar on Talent at Ripple",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/raising-the-bar-on-talent-at-ripple/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "UBRI Panel: Increasing the Number of Women in Blockchain",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/ubri-panel-increasing-the-number-of-women-in-blockchain/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Striking a Work-Life Balance with Parents at Ripple",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/striking-a-work-life-balance-with-parents-at-ripple/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop – Episode 11",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-episode-11/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Case for Digital Asset Regulation Part 2: Two Regulatory Approaches Driving Innovation in Thailand and Abu Dhabi",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/the-case-for-digital-asset-regulation-part-2-two-regulatory-approaches-driving-innovation-in-thailand-and-abu-dhabi/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Designing a Career Path",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/designing-a-career-path/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Empowering Team Members to Be Their Authentic Selves Through Pride at Ripple",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/empowering-team-members-to-be-their-authentic-selves-through-pride-at-ripple/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "2023 Ripple Impact Report: Building Financial and Climate Resilience",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/2023-ripple-impact-report-building-financial-and-climate-resilience/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Privacy and Central Bank Digital Currency",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/privacy-and-central-bank-digital-currency/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Ripple Drop – Episode 10",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/the-ripple-drop-episode-10/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Impact Partner Spotlight: CARE",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/ripple-impact-partner-spotlight-care/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How UPenn Uses Blockchain To Incentivize Sustainable Energy Use",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/how-upenn-uses-blockchain-to-incentivize-sustainable-energy-use/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "On Campus: Fighting COVID-19 With Blockchain at Duke University’s Fuqua School of Business",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/on-campus-fighting-covid-19-with-blockchain-at-duke-universitys-fuqua-school-of-business/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Beyond Boundaries: Matt Curcio Goes For It",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/beyond-boundaries-matt-curcio-goes-for-it/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "A Real Approach to Cryptocurrency Regulation",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/a-real-approach-to-cryptocurrency-regulation/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Welcomes Michael Warren to Board of Directors",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/ripple-welcomes-michael-warren-to-board-of-directors/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Fostering Genuine Connections with the Able at Ripple ERG",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/fostering-genuine-connections-with-the-able-at-ripple-erg/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How the U.S. Can Pave the Way for Global Digital Asset Regulation—and Why It Should",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/how-the-us-can-pave-the-way-for-global-digital-asset-regulationand-why-it-should/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "LatinX at Ripple Co-Lead Ajshia Najafian on Authenticity in Identity",
+    "relevance": "⚪ 低度相关",
+    "source_url": "https://ripple.com/insights/latinx-at-ripple-co-lead-ajshia-najafian-on-authenticity-in-identity/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "How Traditional Finance is Investing in Blockchain",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/how-traditional-finance-is-investing-in-blockchain-report/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Blockchain in Payments Report 2019: Flywheel Set in Motion",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/blockchain-in-payments-report-2019-flywheel-set-in-motion/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Fundamental Value of XRP",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/fundamentals-of-xrp/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Cambridge to Use XRP for Faster Global Payments",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/cambridge-use-xrp-faster-global-payments/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Evolving RippleNet for a Tokenized Future",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/evolving-ripplenet-for-a-tokenized-future/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Next Phase of Institutional DeFi on XRPL: Credit, Compliance, and Confidentiality",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-next-phase-of-institutional-de-fi-on-xrpl/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "RLUSD & XRP Analytics & Insights on RWA.xyz",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/rlusd-xrp-analytics-insights/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Blockchain and Digital Asset Use in ASEAN: CEO Brad Garlinghouse in Convo with IMF’s Ross Leckow at Singapore Fintech Festival",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/blockchain-and-digital-asset-use-in-asean-ceo-brad-garlinghouse-in-convo-with-imfs-ross-leckow-at-singapore-fintech-festival/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Realizing the Internet of Value Through RippleNet",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/realizing-the-internet-of-value-through-ripplenet/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "XRP Ecosystem Grows with New Listing on Uphold",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/xrp-ecosystem-grows-with-new-listing-on-uphold/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "RLUSD in Africa: A New Chapter for Stablecoins and Financial Inclusion",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/rlusd-in-africa-a-new-chapter-for-stablecoins-and-financial-inclusion/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "ODL Sees Record Growth and Traction in 2021",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/record-growth-and-traction-odl-in-2021/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "5 Key Takeaways from Miguel's Epicenter Interview",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/5-key-takeaways-from-miguels-epicenter-interview/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "On-Demand Liquidity Brought to Lithuanian Provider FINCI",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/on-demand-liquidity-brought-to-lithuanian-provider-finci/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Continues to Build Momentum in MENA With First On-Demand Liquidity Deployment in Middle East",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-continues-to-build-momentum-in-mena-with-first-on-demand-liquidity-deployment-in-middle-east/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "VP of Global Payments Sony Joseph on Furthering the Promise of Crypto",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripples-vp-of-payments-furthering-the-promise-of-crypto/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Talking Payments Innovation in Southeast Asia with Nium’s Prajit Nanu",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/talking-payments-innovation-in-southeast-asia-with-instarems-prajit-nanu/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Apex 2025: A Turning Point for Institutional Adoption on the XRP Ledger",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/apex-2025-a-turning-point-for-institutional-adoption-on-the-xrp-ledger/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "First Live On-Demand Liquidity Offering in Japan Expands RippleNet’s Momentum in APAC",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/first-live-on-demand-liquidity-offering-in-japan/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Streamlined Management for Multiple Crypto Liquidity Venues",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/streamlined-management-for-multiple-crypto-liquidity-venues/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Ripple Roots in the Middle East as Adoption of Crypto Solutions Grows",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/ripple-roots-in-the-middle-east-as-adoption-of-crypto-solutions-grows/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Digital Asset Policy & Regulations: UK Policy Summit",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/digital-asset-policy-and-regulations-uk-policy-summit/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Q3 2019 XRP Markets Report",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/q3-2019-markets-report/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "The Republic of Palau Partners with Ripple to Pilot a US Dollar-Backed Stablecoin on the XRP Ledger",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/the-republic-of-palau-partners-with-ripple-to-pilot-a-us-dollar-backed-stablecoin-on-the-xrp-ledger/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "BTC Markets Drives Sustainable Growth of Its Exchange with XRP",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/btc-markets-drives-sustainable-growth-of-its-exchange-with-xrp/"
+  },
+  {
+    "date": "2025-12-16",
+    "year": 2025,
+    "quarter": "2025-Q4",
+    "title": "Adding Value to Cross-Border Payments Is Why MoneyNetInt Runs on Ripple",
+    "relevance": "🔴 高度相关",
+    "source_url": "https://ripple.com/insights/adding-value-to-cross-border-payments-is-why-moneynetint-runs-on-ripple/"
+  }
+]

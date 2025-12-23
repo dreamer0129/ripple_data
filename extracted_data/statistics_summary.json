@@ -1,0 +1,36 @@
+{
+  "total_articles": 606,
+  "articles_with_dates": 562,
+  "date_range": {
+    "earliest": "2014-12-04",
+    "latest": "2025-12-16"
+  },
+  "by_year": {
+    "2025": 450,
+    "2024": 13,
+    "2017": 12,
+    "2020": 21,
+    "2022": 7,
+    "2018": 14,
+    "2023": 14,
+    "2021": 17,
+    "2019": 11,
+    "2016": 2,
+    "2014": 1
+  },
+  "by_quarter": {
+    "Q4": 470,
+    "Q1": 92
+  },
+  "by_relevance": {
+    "🔴 高度相关": 247,
+    "🟡 中度相关": 255,
+    "⚪ 低度相关": 104
+  },
+  "unique_countries": 40,
+  "unique_regions": 10,
+  "unique_corridors": 7,
+  "unique_partners": 40,
+  "total_numeric_data_points": 1484,
+  "total_regulatory_mentions": 2109
+}
