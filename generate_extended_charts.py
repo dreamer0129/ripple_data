@@ -6,14 +6,18 @@ Ripple 市场研究报告 - 扩展图表生成脚本
 """
 
 import json
+import matplotlib
+matplotlib.use('Agg')  # 使用非交互式后端
 import matplotlib.pyplot as plt
+import matplotlib.font_manager as fm
 from pathlib import Path
 from collections import Counter, defaultdict
 import numpy as np
 from datetime import datetime
 
 # 设置中文字体支持
-plt.rcParams['font.sans-serif'] = ['DejaVu Sans', 'Arial Unicode MS', 'SimHei']
+plt.rcParams['font.family'] = 'sans-serif'
+plt.rcParams['font.sans-serif'] = ['WenQuanYi Zen Hei', 'Noto Sans CJK SC', 'DejaVu Sans']
 plt.rcParams['axes.unicode_minus'] = False
 
 # McKinsey/BCG 配色方案
@@ -32,6 +36,11 @@ COLORS = {
 
 plt.style.use('seaborn-v0_8-whitegrid')
 plt.rcParams.update({'font.size': 10})
+
+# 重新设置中文字体（在样式设置之后，确保不被覆盖）
+plt.rcParams['font.family'] = 'sans-serif'
+plt.rcParams['font.sans-serif'] = ['WenQuanYi Zen Hei', 'Noto Sans CJK SC', 'DejaVu Sans']
+plt.rcParams['axes.unicode_minus'] = False
 
 
 class ExtendedChartGenerator:

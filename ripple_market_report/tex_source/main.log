@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian) (preloaded format=xelatex 2025.12.23)  24 DEC 2025 00:02
+This is XeTeX, Version 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian) (preloaded format=xelatex 2025.12.23)  24 DEC 2025 00:21
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1276,7 +1276,34 @@ Underfull \vbox (badness 1147) has occurred while \output is active []
 
 [4
 
-])
+]
+
+
+Package fancyhdr Warning: \headheight is too small (15.0pt): 
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
+
+[5]
+
+
+Package fancyhdr Warning: \headheight is too small (15.0pt): 
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
+
+[6]
+
+
+Package fancyhdr Warning: \headheight is too small (15.0pt): 
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
+
+[7])
 \tf@toc=\write4
 \openout4 = `main.toc'.
 
@@ -1289,13 +1316,13 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
-[5] (./main.lof)
+[8] (./main.lof)
 \tf@lof=\write5
 \openout5 = `main.lof'.
 
 
 
-[6
+[9
 
 ] (./main.lot)
 \tf@lot=\write6
@@ -1303,13 +1330,13 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 
 
 
-[7
+[10
 
 ]
 Chapter 1.
 
 
-[8
+[11
 
 
 ]
@@ -1324,7 +1351,7 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
-[9]
+[12]
 File: ../figures/03_product_mentions.png Graphic file (type bmp)
 <../figures/03_product_mentions.png>
 
@@ -1336,7 +1363,7 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
-[10]
+[13]
 Overfull \hbox (0.79997pt too wide) in paragraph at lines 379--379
 [][] 
  []
@@ -1350,43 +1377,8 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
-[11]
+[14]
 Overfull \hbox (0.79997pt too wide) in paragraph at lines 478--478
-[][] 
- []
-
-
-
-
-Package fancyhdr Warning: \headheight is too small (15.0pt): 
-(fancyhdr)                Make it at least 21.99997pt, for example:
-(fancyhdr)                \setlength{\headheight}{21.99997pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
-
-[12]
-
-
-Package fancyhdr Warning: \headheight is too small (15.0pt): 
-(fancyhdr)                Make it at least 21.99997pt, for example:
-(fancyhdr)                \setlength{\headheight}{21.99997pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
-
-[13]
-Chapter 2.
-
-Overfull \hbox (0.79997pt too wide) in paragraph at lines 506--506
-[][] 
- []
-
-
-
-[14
-
-
-]
-Overfull \hbox (0.79997pt too wide) in paragraph at lines 587--587
 [][] 
  []
 
@@ -1409,6 +1401,23 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
 [16]
+Chapter 2.
+
+Overfull \hbox (0.79997pt too wide) in paragraph at lines 506--506
+[][] 
+ []
+
+
+
+[17
+
+
+]
+Overfull \hbox (0.79997pt too wide) in paragraph at lines 587--587
+[][] 
+ []
+
+
 
 
 Package fancyhdr Warning: \headheight is too small (15.0pt): 
@@ -1417,7 +1426,25 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
-[17]
+[18]
+
+
+Package fancyhdr Warning: \headheight is too small (15.0pt): 
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
+
+[19]
+
+
+Package fancyhdr Warning: \headheight is too small (15.0pt): 
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
+
+[20]
 附录 A.
 
 ! LaTeX Error: \begin{enumerate} on input line 713 ended by \end{itemize}.
@@ -1434,40 +1461,10 @@ Underfull \vbox (badness 1286) has occurred while \output is active []
 
 
 
-[18
+[21
 
 
 ]
-
-
-Package fancyhdr Warning: \headheight is too small (15.0pt): 
-(fancyhdr)                Make it at least 21.99997pt, for example:
-(fancyhdr)                \setlength{\headheight}{21.99997pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
-
-[19]
-附录 B.
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
-
-[20
-
-]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
-
-
-Package fancyhdr Warning: \headheight is too small (15.0pt): 
-(fancyhdr)                Make it at least 21.99997pt, for example:
-(fancyhdr)                \setlength{\headheight}{21.99997pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
-
-[21]
 
 
 Package fancyhdr Warning: \headheight is too small (15.0pt): 
@@ -1477,6 +1474,36 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
 [22]
+附录 B.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[23
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+
+Package fancyhdr Warning: \headheight is too small (15.0pt): 
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
+
+[24]
+
+
+Package fancyhdr Warning: \headheight is too small (15.0pt): 
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
+
+[25]
 附录 C.
 
 Package fontspec Info: 
@@ -1504,7 +1531,7 @@ l.912   \item McKinsey &
 ? 
 
 
-[23
+[26
 
 ] (./chapters_03_04.tex
 
@@ -1515,7 +1542,7 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
-[24]
+[27]
 附录 D.
 
 Overfull \hbox (0.79997pt too wide) in paragraph at lines 8--8
@@ -1529,13 +1556,9 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[25
+[28
 
 ]
-
-LaTeX Warning: Reference `fig:three_regions' on page 26 undefined on input line
- 26.
-
 File: ../figures/17_apac_country_breakdown.png Graphic file (type bmp)
 <../figures/17_apac_country_breakdown.png>
 
@@ -1547,7 +1570,7 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
-[26]
+[29]
 
 
 Package fancyhdr Warning: \headheight is too small (15.0pt): 
@@ -1556,7 +1579,7 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
-[27]
+[30]
 Overfull \hbox (0.79997pt too wide) in paragraph at lines 137--137
 [][] 
  []
@@ -1570,7 +1593,7 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
-[28])
+[31])
 Runaway argument?
 {"Swell 2019: MoneyGram CEO Says 10\item 每年处理超过30 million\ETC.
 ! File ended while scanning use of \@footnotetext.
@@ -1588,11 +1611,11 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
-[29]
+[32]
 附录 E.
 
 
-[30
+[33
 
 ]
 
@@ -1603,7 +1626,7 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
-[31]
+[34]
 附录 F.
 
 Overfull \hbox (0.79997pt too wide) in paragraph at lines 60--60
@@ -1612,7 +1635,7 @@ Overfull \hbox (0.79997pt too wide) in paragraph at lines 60--60
 
 
 
-[32
+[35
 
 
 ]
@@ -1629,38 +1652,13 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
-[33]
+[36]
 附录 G.
 
 Overfull \hbox (0.79997pt too wide) in paragraph at lines 168--168
 [][] 
  []
 
-
-
-[34
-
-
-]
-
-
-Package fancyhdr Warning: \headheight is too small (15.0pt): 
-(fancyhdr)                Make it at least 21.99997pt, for example:
-(fancyhdr)                \setlength{\headheight}{21.99997pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
-
-[35]
-
-
-Package fancyhdr Warning: \headheight is too small (15.0pt): 
-(fancyhdr)                Make it at least 21.99997pt, for example:
-(fancyhdr)                \setlength{\headheight}{21.99997pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
-
-[36]
-附录 H.
 
 
 [37
@@ -1685,7 +1683,7 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
 [39]
-附录 I.
+附录 H.
 
 
 [40
@@ -1701,38 +1699,38 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
 [41]
+
+
+Package fancyhdr Warning: \headheight is too small (15.0pt): 
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
+
+[42]
+附录 I.
+
+
+[43
+
+
+]
+
+
+Package fancyhdr Warning: \headheight is too small (15.0pt): 
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
+
+[44]
 附录 J.
 
 
-[42
+[45
 
 
 ]
-
-
-Package fancyhdr Warning: \headheight is too small (15.0pt): 
-(fancyhdr)                Make it at least 21.99997pt, for example:
-(fancyhdr)                \setlength{\headheight}{21.99997pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
-
-[43]
-附录 K.
-
-
-[44
-
-
-]
-
-
-Package fancyhdr Warning: \headheight is too small (15.0pt): 
-(fancyhdr)                Make it at least 21.99997pt, for example:
-(fancyhdr)                \setlength{\headheight}{21.99997pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
-
-[45]
 
 
 Package fancyhdr Warning: \headheight is too small (15.0pt): 
@@ -1742,7 +1740,7 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
 [46]
-附录 L.
+附录 K.
 
 
 [47
@@ -1767,7 +1765,7 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
 [49]
-附录 M.
+附录 L.
 
 
 [50
@@ -1782,7 +1780,32 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
-[51])
+[51]
+
+
+Package fancyhdr Warning: \headheight is too small (15.0pt): 
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
+
+[52]
+附录 M.
+
+
+[53
+
+
+]
+
+
+Package fancyhdr Warning: \headheight is too small (15.0pt): 
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
+
+[54])
 
 ! LaTeX Error: \begin{itemize} on input line 157 ended by \end{document}.
 
@@ -1802,14 +1825,11 @@ Package fancyhdr Warning: \headheight is too small (15.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-6.99997pt}.
 
-[52] (./main.aux)
+[55] (./main.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2022/07/14>
  ***********
-
-
-LaTeX Warning: There were undefined references.
 
 
 LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
@@ -1823,10 +1843,10 @@ LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
 Here is how much of TeX's memory you used:
  39710 strings out of 473835
  975813 string characters out of 5731945
- 1453659 words of memory out of 5000000
+ 1453806 words of memory out of 5000000
  62116 multiletter control sequences out of 15000+600000
  569059 words of font info for 112 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 93i,17n,112p,727b,1364s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 93i,17n,112p,727b,1372s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.pdf (52 pages).
+Output written on main.pdf (55 pages).
