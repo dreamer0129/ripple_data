@@ -1,1 +1,5 @@
-figures/*
+report_figures/*
+ripple_market_report/figures/*
+
+ripple_market_report/tex_source/main.aux
+ripple_market_report/tex_source/main.lof

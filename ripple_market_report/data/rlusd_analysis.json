@@ -1,0 +1,1648 @@
+{
+  "metadata": {
+    "extraction_date": "2025-12-24 00:40:07",
+    "source_directory": "ripple_blogs",
+    "total_blogs_scanned": 606
+  },
+  "summary_statistics": {
+    "total_articles": 46,
+    "articles_with_dates": 0,
+    "total_rlusd_mentions": 332,
+    "first_mention_date": null,
+    "first_mention_article": null,
+    "latest_mention_date": null,
+    "timeline_events_count": 0,
+    "market_data_points": 81,
+    "regulatory_mentions": 52,
+    "dual_asset_cases": 5,
+    "use_case_summary": {
+      "cross_border_payments": 86,
+      "remittances": 55,
+      "corporate_treasury": 76,
+      "defi": 142,
+      "trading": 201
+    }
+  },
+  "articles": [
+    {
+      "filename": "76_RLUSD & XRP Analytics & Insights on RWA.xyz.md",
+      "title": "RLUSD & XRP Analytics & Insights on RWA.xyz",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 9,
+      "content_length": 4156,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 0,
+        "defi": 3,
+        "trading": 1
+      }
+    },
+    {
+      "filename": "40_Q3 2024 XRP Markets Report.md",
+      "title": "Q3 2024 XRP Markets Report",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 9,
+      "content_length": 15190,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 0,
+        "defi": 1,
+        "trading": 14
+      }
+    },
+    {
+      "filename": "65_2025 Crypto Predictions from Ripple Leadership.md",
+      "title": "2025 Crypto Predictions from Ripple Leadership",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 3,
+      "content_length": 9710,
+      "use_cases": {
+        "cross_border_payments": 1,
+        "remittances": 0,
+        "corporate_treasury": 0,
+        "defi": 9,
+        "trading": 6
+      }
+    },
+    {
+      "filename": "139_From Vision to Realization Tokenizing Real Estate.md",
+      "title": "From Vision to Realization: Tokenizing Real Estate on the XRP Ledger",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 1,
+      "content_length": 7598,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 1,
+        "defi": 1,
+        "trading": 8
+      }
+    },
+    {
+      "filename": "120_A New Era of Stablecoins Ripple USD Begins Testin.md",
+      "title": "A New Era of Stablecoins: Ripple USD Begins Testing on the XRP Ledger Mainnet",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 26,
+      "content_length": 2776,
+      "use_cases": {
+        "cross_border_payments": 1,
+        "remittances": 0,
+        "corporate_treasury": 2,
+        "defi": 2,
+        "trading": 2
+      }
+    },
+    {
+      "filename": "17_Five Themes that Defined Ripple Swell 2025.md",
+      "title": "Five Themes that Defined Ripple Swell 2025",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 5,
+      "content_length": 7406,
+      "use_cases": {
+        "cross_border_payments": 1,
+        "remittances": 0,
+        "corporate_treasury": 3,
+        "defi": 7,
+        "trading": 6
+      }
+    },
+    {
+      "filename": "31_Top Cross-Border & Stablecoin Payment Providers in.md",
+      "title": "Top Cross-Border & Stablecoin Payment Providers in 2025",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 2,
+      "content_length": 5732,
+      "use_cases": {
+        "cross_border_payments": 9,
+        "remittances": 0,
+        "corporate_treasury": 4,
+        "defi": 2,
+        "trading": 0
+      }
+    },
+    {
+      "filename": "04_Institutional DeFi on the XRP Ledger What's Live .md",
+      "title": "Institutional DeFi on the XRP Ledger: What's Live and What's Next",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 4,
+      "content_length": 12990,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 0,
+        "defi": 18,
+        "trading": 14
+      }
+    },
+    {
+      "filename": "88_Apex 2025 A Turning Point for Institutional Adopt.md",
+      "title": "Apex 2025: A Turning Point for Institutional Adoption on the XRP Ledger",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 4,
+      "content_length": 6512,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 2,
+        "defi": 0,
+        "trading": 3
+      }
+    },
+    {
+      "filename": "254_Insights.md",
+      "title": "Insights",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 8,
+      "content_length": 1680,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 0,
+        "defi": 2,
+        "trading": 0
+      }
+    },
+    {
+      "filename": "01_Ushering in the Future of Crypto Payments with Sta.md",
+      "title": "Ushering in the Future of Crypto Payments with Stablecoins",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 24,
+      "content_length": 7383,
+      "use_cases": {
+        "cross_border_payments": 4,
+        "remittances": 1,
+        "corporate_treasury": 3,
+        "defi": 3,
+        "trading": 5
+      }
+    },
+    {
+      "filename": "275_Ripple Joins Pledge 1% to Expand Commitment to Soc.md",
+      "title": "Ripple Joins Pledge 1% to Expand Commitment to Social Impact and Blockchain Innovation",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 1,
+      "content_length": 4939,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 0,
+        "defi": 0,
+        "trading": 1
+      }
+    },
+    {
+      "filename": "185_Tokenized Treasuries Go Live on the XRPL Ondo Fin.md",
+      "title": "Tokenized Treasuries Go Live on the XRPL: Ondo Finance’s OUSG Unlocks Institutional Access with Seamless Mint & Redemptions via Ripple’s RLUSD Stablecoin",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 5,
+      "content_length": 5416,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 2,
+        "defi": 0,
+        "trading": 5
+      }
+    },
+    {
+      "filename": "22_Q4 2024 XRP Markets Report.md",
+      "title": "Q4 2024 XRP Markets Report",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 7,
+      "content_length": 15543,
+      "use_cases": {
+        "cross_border_payments": 2,
+        "remittances": 0,
+        "corporate_treasury": 1,
+        "defi": 7,
+        "trading": 25
+      }
+    },
+    {
+      "filename": "02_Stablecoin Use Cases What Are They Used For.md",
+      "title": "Stablecoin Use Cases: What Are They Used For?",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 18,
+      "content_length": 5635,
+      "use_cases": {
+        "cross_border_payments": 1,
+        "remittances": 2,
+        "corporate_treasury": 2,
+        "defi": 4,
+        "trading": 8
+      }
+    },
+    {
+      "filename": "193_Digital Asset Custody in Action Three Use Cases D.md",
+      "title": "Digital Asset Custody in Action: Three Use Cases Driving Institutional Adoption",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 3,
+      "content_length": 7141,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 1,
+        "corporate_treasury": 0,
+        "defi": 1,
+        "trading": 3
+      }
+    },
+    {
+      "filename": "264_It’s Prime Time Ripple Closes Hidden Road Acquisi.md",
+      "title": "It’s Prime Time: Ripple Closes Hidden Road Acquisition to Bring Prime Brokerage into the Digital Age",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 6,
+      "content_length": 3488,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 0,
+        "defi": 0,
+        "trading": 1
+      }
+    },
+    {
+      "filename": "126_Ripple Reimagines Giving with $25M Stablecoin-Powe.md",
+      "title": "Ripple Reimagines Giving with $25M Stablecoin-Powered Donation",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 6,
+      "content_length": 6396,
+      "use_cases": {
+        "cross_border_payments": 1,
+        "remittances": 0,
+        "corporate_treasury": 0,
+        "defi": 0,
+        "trading": 0
+      }
+    },
+    {
+      "filename": "202_Unlocking Opportunity Ripple and Mercy Corps Vent.md",
+      "title": "Unlocking Opportunity: Ripple and Mercy Corps Ventures Expand Partnership to Equip Emerging Market Entrepreneurs",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 3,
+      "content_length": 5002,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 3,
+        "corporate_treasury": 2,
+        "defi": 2,
+        "trading": 0
+      }
+    },
+    {
+      "filename": "238_Apex 2025 Meet the Visionaries Redefining Blockch.md",
+      "title": "Apex 2025: Meet the Visionaries Redefining Blockchain and Finance",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 1,
+      "content_length": 4843,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 2,
+        "defi": 7,
+        "trading": 1
+      }
+    },
+    {
+      "filename": "07_What is a Stablecoin Types, How They Work & Regul.md",
+      "title": "What is a Stablecoin? Types, How They Work & Regulations",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 19,
+      "content_length": 7470,
+      "use_cases": {
+        "cross_border_payments": 2,
+        "remittances": 1,
+        "corporate_treasury": 4,
+        "defi": 8,
+        "trading": 6
+      }
+    },
+    {
+      "filename": "16_Building the Future of Financial Infrastructure wi.md",
+      "title": "Building the Future of Financial Infrastructure with Blockchain and Digital Assets",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 7,
+      "content_length": 8752,
+      "use_cases": {
+        "cross_border_payments": 4,
+        "remittances": 0,
+        "corporate_treasury": 1,
+        "defi": 6,
+        "trading": 12
+      }
+    },
+    {
+      "filename": "155_Q1 2025 XRP Markets Report.md",
+      "title": "Q1 2025 XRP Markets Report",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 3,
+      "content_length": 9113,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 0,
+        "defi": 1,
+        "trading": 12
+      }
+    },
+    {
+      "filename": "329_Ripple Expands Academic Collaboration with New Adv.md",
+      "title": "Ripple Expands Academic Collaboration with New Advisory Council, University of San Francisco Partnership and UBRI Renewals in RLUSD",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 11,
+      "content_length": 5738,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 0,
+        "defi": 1,
+        "trading": 2
+      }
+    },
+    {
+      "filename": "10_Cross Border Payments A Guide to International Pa.md",
+      "title": "Cross Border Payments: A Guide to International Payments",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 3,
+      "content_length": 12458,
+      "use_cases": {
+        "cross_border_payments": 4,
+        "remittances": 4,
+        "corporate_treasury": 3,
+        "defi": 0,
+        "trading": 4
+      }
+    },
+    {
+      "filename": "13_Not all Stablecoins are Created Equal Why Infrast.md",
+      "title": "Not all Stablecoins are Created Equal: Why Infrastructure Matters More than Hype",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 5,
+      "content_length": 5257,
+      "use_cases": {
+        "cross_border_payments": 1,
+        "remittances": 1,
+        "corporate_treasury": 1,
+        "defi": 0,
+        "trading": 3
+      }
+    },
+    {
+      "filename": "49_4 Key Themes from Ripple’s Annual Swell Conference.md",
+      "title": "4 Key Themes from Ripple’s Annual Swell Conference",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 5,
+      "content_length": 7629,
+      "use_cases": {
+        "cross_border_payments": 3,
+        "remittances": 1,
+        "corporate_treasury": 1,
+        "defi": 4,
+        "trading": 2
+      }
+    },
+    {
+      "filename": "06_What is a Stablecoin Types, How They Work & Regul.md",
+      "title": "What is a Stablecoin? Types, How They Work & Regulations",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 19,
+      "content_length": 7414,
+      "use_cases": {
+        "cross_border_payments": 2,
+        "remittances": 1,
+        "corporate_treasury": 4,
+        "defi": 8,
+        "trading": 6
+      }
+    },
+    {
+      "filename": "56_XRP Community Day 2025 A Record-Breaking Event Un.md",
+      "title": "XRP Community Day 2025: A Record-Breaking Event Uniting the Global Community",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 6,
+      "content_length": 8827,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 1,
+        "defi": 13,
+        "trading": 2
+      }
+    },
+    {
+      "filename": "137_Ripple Impact Pilot RLUSD for Drought Relief in K.md",
+      "title": "Ripple Impact Pilot: RLUSD for Drought Relief in Kenya",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 17,
+      "content_length": 5798,
+      "use_cases": {
+        "cross_border_payments": 3,
+        "remittances": 1,
+        "corporate_treasury": 0,
+        "defi": 2,
+        "trading": 0
+      }
+    },
+    {
+      "filename": "21_Stablecoins for Payments Faster, Lower Cost Cross.md",
+      "title": "Stablecoins for Payments: Faster, Lower Cost Cross-Border Transactions",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 9,
+      "content_length": 8678,
+      "use_cases": {
+        "cross_border_payments": 8,
+        "remittances": 2,
+        "corporate_treasury": 4,
+        "defi": 5,
+        "trading": 4
+      }
+    },
+    {
+      "filename": "418_2024 Ripple Impact Report Catalyzing Impact with .md",
+      "title": "2024 Ripple Impact Report: Catalyzing Impact with Blockchain",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 3,
+      "content_length": 2996,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 0,
+        "defi": 0,
+        "trading": 0
+      }
+    },
+    {
+      "filename": "90_Crypto Momentum in the US What’s Next for Ripple .md",
+      "title": "Crypto Momentum in the US: What’s Next for Ripple Payments",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 4,
+      "content_length": 5502,
+      "use_cases": {
+        "cross_border_payments": 8,
+        "remittances": 0,
+        "corporate_treasury": 1,
+        "defi": 1,
+        "trading": 2
+      }
+    },
+    {
+      "filename": "116_Digital Asset Custody A Guide to Crypto Custody f.md",
+      "title": "Digital Asset Custody: A Guide to Crypto Custody for Institutions​",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 3,
+      "content_length": 13499,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 0,
+        "defi": 2,
+        "trading": 4
+      }
+    },
+    {
+      "filename": "03_Stablecoin Remittances Efficiency, Cost & Other B.md",
+      "title": "Stablecoin Remittances: Efficiency, Cost & Other Benefits",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 4,
+      "content_length": 11048,
+      "use_cases": {
+        "cross_border_payments": 8,
+        "remittances": 30,
+        "corporate_treasury": 0,
+        "defi": 0,
+        "trading": 6
+      }
+    },
+    {
+      "filename": "09_The Rise of Global Stablecoins on the XRPL Real U.md",
+      "title": "The Rise of Global Stablecoins on the XRPL: Real Utility, Real Adoption",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 5,
+      "content_length": 6252,
+      "use_cases": {
+        "cross_border_payments": 1,
+        "remittances": 3,
+        "corporate_treasury": 3,
+        "defi": 4,
+        "trading": 8
+      }
+    },
+    {
+      "filename": "323_Crypto Interoperability Why Global Regulatory Con.md",
+      "title": "Crypto Interoperability: Why Global Regulatory Convergence is Key to Stablecoin Fungibility",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 1,
+      "content_length": 7439,
+      "use_cases": {
+        "cross_border_payments": 5,
+        "remittances": 0,
+        "corporate_treasury": 1,
+        "defi": 1,
+        "trading": 1
+      }
+    },
+    {
+      "filename": "51_5 Key Steps to Unlocking Stablecoin Adoption.md",
+      "title": "5 Key Steps to Unlocking Stablecoin Adoption",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 4,
+      "content_length": 8012,
+      "use_cases": {
+        "cross_border_payments": 3,
+        "remittances": 0,
+        "corporate_treasury": 4,
+        "defi": 2,
+        "trading": 2
+      }
+    },
+    {
+      "filename": "147_The Multichain Future is Here Ripple USD (RLUSD) .md",
+      "title": "The Multichain Future is Here: Ripple USD (RLUSD) Expands to L2s with Wormhole’s NTT Standard",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 23,
+      "content_length": 4475,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 1,
+        "defi": 3,
+        "trading": 3
+      }
+    },
+    {
+      "filename": "92_Ripple Roots in the Middle East as Adoption of Cry.md",
+      "title": "Ripple Roots in the Middle East as Adoption of Crypto Solutions Grows",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 4,
+      "content_length": 4436,
+      "use_cases": {
+        "cross_border_payments": 5,
+        "remittances": 1,
+        "corporate_treasury": 5,
+        "defi": 1,
+        "trading": 0
+      }
+    },
+    {
+      "filename": "81_RLUSD in Africa A New Chapter for Stablecoins and.md",
+      "title": "RLUSD in Africa: A New Chapter for Stablecoins and Financial Inclusion",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 16,
+      "content_length": 5146,
+      "use_cases": {
+        "cross_border_payments": 1,
+        "remittances": 3,
+        "corporate_treasury": 2,
+        "defi": 2,
+        "trading": 1
+      }
+    },
+    {
+      "filename": "34_Digital Asset Custody Building Institutional Resi.md",
+      "title": "Digital Asset Custody: Building Institutional Resilience, Compliance, and Scaled",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 3,
+      "content_length": 9687,
+      "use_cases": {
+        "cross_border_payments": 2,
+        "remittances": 0,
+        "corporate_treasury": 8,
+        "defi": 0,
+        "trading": 3
+      }
+    },
+    {
+      "filename": "08_Building the One-Stop Shop for Digital Asset Infra.md",
+      "title": "Building the One-Stop Shop for Digital Asset Infrastructure",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 1,
+      "content_length": 6830,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 5,
+        "defi": 1,
+        "trading": 5
+      }
+    },
+    {
+      "filename": "11_How the Tokenization of Financial Assets is Transf.md",
+      "title": "How the Tokenization of Financial Assets is Transforming Financial Services",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 3,
+      "content_length": 8584,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 1,
+        "defi": 6,
+        "trading": 8
+      }
+    },
+    {
+      "filename": "324_Insights.md",
+      "title": "Insights",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 8,
+      "content_length": 1668,
+      "use_cases": {
+        "cross_border_payments": 0,
+        "remittances": 0,
+        "corporate_treasury": 2,
+        "defi": 2,
+        "trading": 0
+      }
+    },
+    {
+      "filename": "18_Expanding Digital Asset Adoption Across the EU.md",
+      "title": "Expanding Digital Asset Adoption Across the EU",
+      "date": null,
+      "url": "",
+      "rlusd_mentions": 1,
+      "content_length": 5764,
+      "use_cases": {
+        "cross_border_payments": 6,
+        "remittances": 0,
+        "corporate_treasury": 0,
+        "defi": 0,
+        "trading": 2
+      }
+    }
+  ],
+  "timeline": [],
+  "market_data": {
+    "amounts": [
+      {
+        "value": "552.2",
+        "unit": "million",
+        "context": ", ETH ETFs made a landmark debut in the U.S., with issuers like BlackRock, Fidelity, and Grayscale entering the market. U.S. ETH ETFs have attracted $552.2 million so far, while U.S. Bitcoin ETFs have sustained impressive momentum, achieving a year-to-date inflow of $18.5 billion. In 2024, crypto ETFs ha",
+        "source": "Q3 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "18.5",
+        "unit": "billion",
+        "context": ". U.S. ETH ETFs have attracted $552.2 million so far, while U.S. Bitcoin ETFs have sustained impressive momentum, achieving a year-to-date inflow of $18.5 billion. In 2024, crypto ETFs have indisputably led the ETF space. Out of the 529 ETFs launched this year, BlackRock’s IBIT and Fidelity’s FBTC have",
+        "source": "Q3 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "125",
+        "unit": "million",
+        "context": "SEC Lawsuit: XRP is Not A Security Remains the Law of the LandOn August 7, the Judge issued a remedies order requiring Ripple to pay $125 million for certain historic unregistered sales of XRP to sophisticated third-party institutions. The amount is significantly lower than the unpreced",
+        "source": "Q3 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "2",
+        "unit": "billion",
+        "context": "H ETFs made a landmark debut in the U.S., with issuers like BlackRock, Fidelity, and Grayscale entering the market. U.S. ETH ETFs have attracted $552.2 million so far, while U.S. Bitcoin ETFs have sustained impressive momentum, achieving a year-to-date inflow of $18.5 billion. In 2024, crypto ETFs ha",
+        "source": "Q3 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "125",
+        "unit": "million",
+        "context": "SEC Lawsuit: XRP is Not A Security Remains the Law of the LandOn August 7, the Judge issued a remedies order requiring Ripple to pay $125 million for certain historic unregistered sales of XRP to sophisticated third-party institutions. The amount is significantly lower than the unpreced",
+        "source": "Q3 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "134",
+        "unit": "million",
+        "context": "riendly lawmakers across the House and Senate. The Washington Post reported that Fairshake, a PAC funded by the crypto industry, has spent more than $134 million this election cycle. Both Trump and Harris have made public comments regarding their stance on crypto, signaling openness to collaborating wi",
+        "source": "Q3 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "750",
+        "unit": "million",
+        "context": "quarters, with larger volumes observed on Binance, Bybit, and Upbit. Notably, the first half of the third quarter saw substantial volumes, averaging $750 million daily, before stabilizing in the second half and then picking up again in the final days of September.",
+        "source": "Q3 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "8.5",
+        "unit": "million",
+        "context": "Despite a drop in DEX volume, the Total Value Locked (TVL) in Automated Market Makers (AMMs) grew significantly, doubling from $8.5 million to $16.2 million. The most notable TVL increases were seen in the CRYPTO/XRP (Cryptoland) and MAG/XRP (Magnetic) pools.",
+        "source": "Q3 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "16.2",
+        "unit": "million",
+        "context": "Despite a drop in DEX volume, the Total Value Locked (TVL) in Automated Market Makers (AMMs) grew significantly, doubling from $8.5 million to $16.2 million. The most notable TVL increases were seen in the CRYPTO/XRP (Cryptoland) and MAG/XRP (Magnetic) pools.",
+        "source": "Q3 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "56.6",
+        "unit": "billion",
+        "context": "er says that major businesses like MicroStrategy have already proven the strategy, with 32 publicly traded companies currently holding approximately $56.6 billion worth of bitcoin in corporate treasuries.",
+        "source": "2025 Crypto Predictions from Ripple Leadership",
+        "date": null
+      },
+      {
+        "value": "1",
+        "unit": "billion",
+        "context": "1. Real-world utility eclipses experimentation",
+        "source": "Five Themes that Defined Ripple Swell 2025",
+        "date": null
+      },
+      {
+        "value": "40",
+        "unit": "billion",
+        "context": "With six major acquisitions in two years, a new $40 billion valuation and expansion across the payments, custody, stablecoin, and prime brokerage solutions, Ripple is clearly positioning itself as the",
+        "source": "Five Themes that Defined Ripple Swell 2025",
+        "date": null
+      },
+      {
+        "value": "225",
+        "unit": "million",
+        "context": "Visa began piloting stablecoin settlement for their customers earlier this year, and the business shared they’ve settled more than $225 million to date in stablecoin volume across participating clients. Similarly, Worldpay plans to offer global stablecoin payouts for clients in the US",
+        "source": "Top Cross-Border & Stablecoin Payment Providers in 2025",
+        "date": null
+      },
+      {
+        "value": "70",
+        "unit": "billion",
+        "context": "was Ripple’s first use case for blockchain technology. In the interview, Long shares how Ripple Payments has used crypto technology to process over $70 billion in payments to date, and that the launch of RLUSD gives providers another blockchain-powered payment option for fast, secure and low-cost cro",
+        "source": "Ushering in the Future of Crypto Payments with Stablecoins",
+        "date": null
+      },
+      {
+        "value": "170",
+        "unit": "billion",
+        "context": "nominated stablecoins, especially in regions like APAC, the EU and Australia. With stablecoin supply on the rise—currently boasting a market cap of ~$170 billion and with projections of nearly $3 trillion within the next five years—Ripple sees an opening to meet the diverse needs of its global payments",
+        "source": "Ushering in the Future of Crypto Payments with Stablecoins",
+        "date": null
+      },
+      {
+        "value": "180",
+        "unit": "million",
+        "context": "Since launching Ripple Impact in 2018, Ripple has donated more than $180 million globally to support partners and initiatives that address critical challenges like building financial resilience  in emerging markets, delive",
+        "source": "Ripple Joins Pledge 1% to Expand Commitment to Social Impact and Blockchain Innovation",
+        "date": null
+      },
+      {
+        "value": "80",
+        "unit": "million",
+        "context": "At the foundation of Ripple Impact’s mission is building financial resilience and blockchain innovation. With $80 million committed to the University Blockchain Research Initiative (UBRI), Ripple has partnered with more than 50 leading academic institutions acros",
+        "source": "Ripple Joins Pledge 1% to Expand Commitment to Social Impact and Blockchain Innovation",
+        "date": null
+      },
+      {
+        "value": "500",
+        "unit": "m",
+        "context": "ademic institutions across 26 countries including the University of California Berkeley and University College London. UBRI has supported more than 1,500 blockchain research projects and 600 new or expanded fintech courses.",
+        "source": "Ripple Joins Pledge 1% to Expand Commitment to Social Impact and Blockchain Innovation",
+        "date": null
+      },
+      {
+        "value": "100",
+        "unit": "million",
+        "context": "Ripple has remained ambitious in its commitments to sustainability. The company has pledged $100 million to scaling voluntary carbon markets and funding new solutions that enhance transparency and efficiency in carbon credit trading.",
+        "source": "Ripple Joins Pledge 1% to Expand Commitment to Social Impact and Blockchain Innovation",
+        "date": null
+      },
+      {
+        "value": "1.3",
+        "unit": "B",
+        "context": "",
+        "source": "Tokenized Treasuries Go Live on the XRPL: Ondo Finance’s OUSG Unlocks Institutional Access with Seamless Mint & Redemptions via Ripple’s RLUSD Stablecoin",
+        "date": null
+      },
+      {
+        "value": "670",
+        "unit": "M",
+        "context": "",
+        "source": "Tokenized Treasuries Go Live on the XRPL: Ondo Finance’s OUSG Unlocks Institutional Access with Seamless Mint & Redemptions via Ripple’s RLUSD Stablecoin",
+        "date": null
+      },
+      {
+        "value": "7",
+        "unit": "B",
+        "context": "easuries on public blockchains, with the compliance and efficiency they need. This represents progress in bringing trusted financial assets into a 24/7 market—enabling greater liquidity, operational efficiency, and faster access to capital.”",
+        "source": "Tokenized Treasuries Go Live on the XRPL: Ondo Finance’s OUSG Unlocks Institutional Access with Seamless Mint & Redemptions via Ripple’s RLUSD Stablecoin",
+        "date": null
+      },
+      {
+        "value": "5",
+        "unit": "billion",
+        "context": "y Upbit Korea (20%) and Coinbase (9%). Following Trump’s election victory, spot trading volumes across all exchanges surged significantly, averaging $5 billion daily from mid-November through December—up from $500 million the previous month. December 2 marked a record-breaking day, with nearly $25 bi",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "500",
+        "unit": "million",
+        "context": "ction victory, spot trading volumes across all exchanges surged significantly, averaging $5 billion daily from mid-November through December—up from $500 million the previous month. December 2 marked a record-breaking day, with nearly $25 billion in spot volume traded across CCData’s Top Tier exchanges",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "25",
+        "unit": "billion",
+        "context": "ng $5 billion daily from mid-November through December—up from $500 million the previous month. December 2 marked a record-breaking day, with nearly $25 billion in spot volume traded across CCData’s Top Tier exchanges. Notably, Coinbase doubled its share of total XRP trading volume, underscoring U.S.",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "3.4",
+        "unit": "billion",
+        "context": "Taking a look at XRP markets in Q4, XRP volumes were elevated as average daily volumes (ADV) were at $3.4 billion on top-tier exchanges. The XRP/BTC ratio increased 130% over Q4. This is particularly significant during a time when Bitcoin reached its – at",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "1",
+        "unit": "billion",
+        "context": "potential based on many external market dynamics. Institutional demand for XRP products continued to increase as WisdomTree and Coinshares filed an S-1 for a spot XRP joining three other ETF issuers, including Bitwise, Canary Capital, and 21 Shares.",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "500",
+        "unit": "million",
+        "context": "ction victory, spot trading volumes across all exchanges surged significantly, averaging $5 billion daily from mid-November through December—up from $500 million the previous month. December 2 marked a record-breaking day, with nearly $25 billion in spot volume traded across CCData’s Top Tier exchanges",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "5",
+        "unit": "billion",
+        "context": "y Upbit Korea (20%) and Coinbase (9%). Following Trump’s election victory, spot trading volumes across all exchanges surged significantly, averaging $5 billion daily from mid-November through December—up from $500 million the previous month. December 2 marked a record-breaking day, with nearly $25 bi",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "25",
+        "unit": "billion",
+        "context": "ng $5 billion daily from mid-November through December—up from $500 million the previous month. December 2 marked a record-breaking day, with nearly $25 billion in spot volume traded across CCData’s Top Tier exchanges. Notably, Coinbase doubled its share of total XRP trading volume, underscoring U.S.",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "220",
+        "unit": "B",
+        "context": "",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "70",
+        "unit": "billion",
+        "context": "highs of around 200% before a correction to 160% at year’s end. By November-end, XRP price also reached its high water mark for the year at around $2.70, an increase of more than 500% from early November.",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "774.15",
+        "unit": "M",
+        "context": "",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "31.23",
+        "unit": "M",
+        "context": "",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "63.4",
+        "unit": "M",
+        "context": "",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "1",
+        "unit": "B",
+        "context": "potential based on many external market dynamics. Institutional demand for XRP products continued to increase as WisdomTree and Coinshares filed an S-1 for a spot XRP joining three other ETF issuers, including Bitwise, Canary Capital, and 21 Shares.",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "25",
+        "unit": "M",
+        "context": "**来源**: [https://ripple.com/insights/ripple-reimagines-giving-with-25-m-stablecoin-powered-donation/](https://ripple.com/insights/ripple-reimagines-giving-with-25-m-stablecoin-powered-donation/)",
+        "source": "Ripple Reimagines Giving with $25M Stablecoin-Powered Donation",
+        "date": null
+      },
+      {
+        "value": "25",
+        "unit": "million",
+        "context": "**来源**: [https://ripple.com/insights/ripple-reimagines-giving-with-25-m-stablecoin-powered-donation/](https://ripple.com/insights/ripple-reimagines-giving-with-25-m-stablecoin-powered-donation/)",
+        "source": "Ripple Reimagines Giving with $25M Stablecoin-Powered Donation",
+        "date": null
+      },
+      {
+        "value": "25",
+        "unit": "million",
+        "context": "**来源**: [https://ripple.com/insights/ripple-reimagines-giving-with-25-m-stablecoin-powered-donation/](https://ripple.com/insights/ripple-reimagines-giving-with-25-m-stablecoin-powered-donation/)",
+        "source": "Ripple Reimagines Giving with $25M Stablecoin-Powered Donation",
+        "date": null
+      },
+      {
+        "value": "200",
+        "unit": "million",
+        "context": "dge is part of Ripple’s larger mission to use crypto-enabled solutions to drive long-term, inclusive impact. Since 2018, Ripple has contributed over $200 million to nonprofits and universities worldwide.",
+        "source": "Ripple Reimagines Giving with $25M Stablecoin-Powered Donation",
+        "date": null
+      },
+      {
+        "value": "5.5",
+        "unit": "M",
+        "context": "",
+        "source": "Unlocking Opportunity: Ripple and Mercy Corps Ventures Expand Partnership to Equip Emerging Market Entrepreneurs",
+        "date": null
+      },
+      {
+        "value": "500",
+        "unit": "M",
+        "context": "evelopment and humanitarian organization. They have unparalleled visibility into high-impact startups across frontier markets, evaluating more than 1,500 startups annually and supporting founders whose products tackle critical financial inclusion challenges.",
+        "source": "Unlocking Opportunity: Ripple and Mercy Corps Ventures Expand Partnership to Equip Emerging Market Entrepreneurs",
+        "date": null
+      },
+      {
+        "value": "50",
+        "unit": "B",
+        "context": "",
+        "source": "Building the Future of Financial Infrastructure with Blockchain and Digital Assets",
+        "date": null
+      },
+      {
+        "value": "37.7",
+        "unit": "M",
+        "context": "",
+        "source": "Q1 2025 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "214",
+        "unit": "M",
+        "context": "",
+        "source": "Q1 2025 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "1",
+        "unit": "M",
+        "context": "ng $37.7M in inflows and bringing their year-to-date total to $214M — just $1M shy of overtaking global Ethereum funds. Franklin Templeton filed an S-1 for a spot XRP ETF in the U.S., CME announced the expansion of its crypto derivatives suite with the launch of XRP futures, and Volatility Shares sub",
+        "source": "Q1 2025 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "5",
+        "unit": "M",
+        "context": "**关键词匹配数**: 5",
+        "source": "Q1 2025 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "125",
+        "unit": "M",
+        "context": "",
+        "source": "Q1 2025 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "50",
+        "unit": "M",
+        "context": "amid a volatile market and outperforming nearly every major crypto. Throughout Q1, XRP outpaced assets like BTC and ETH—at one point climbing nearly 50% in early February. While ETH and SOL trended sharply downward and BTC hovered near breakeven, XRP demonstrated clear relative strength.",
+        "source": "Q1 2025 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "1.25",
+        "unit": "B",
+        "context": "",
+        "source": "Q1 2025 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "3.2",
+        "unit": "B",
+        "context": "",
+        "source": "Q1 2025 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "16",
+        "unit": "B",
+        "context": "ns like Bitcoin and Ethereum. Despite this cooling, DeFi activity proved to be more resilient than other segments, with DEX volume decreasing by just 16% quarter-over-quarter, outperforming declines across most other chains.",
+        "source": "Q1 2025 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "90",
+        "unit": "M",
+        "context": "",
+        "source": "Q1 2025 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "300",
+        "unit": "M",
+        "context": "",
+        "source": "Q1 2025 XRP Markets Report",
+        "date": null
+      },
+      {
+        "value": "1.5",
+        "unit": "million",
+        "context": "er includes the formation of an Advisory Council of world-class researchers, a new collaboration with the University of San Francisco (USF) and over $1.5 million in renewed university partnerships funded entirely in Ripple USD (RLUSD) — Ripple’s U.S. dollar-backed stablecoin.",
+        "source": "Ripple Expands Academic Collaboration with New Advisory Council, University of San Francisco Partnership and UBRI Renewals in RLUSD",
+        "date": null
+      },
+      {
+        "value": "80",
+        "unit": "million",
+        "context": "UBRI has long been a cornerstone of Ripple’s investment in innovation, supporting more than 60 universities worldwide and committing over $80 million in research funding since 2018. Now, with the launch of Ripple’s Advisory Council, Ripple is formalizing a new structure for collaboration ac",
+        "source": "Ripple Expands Academic Collaboration with New Advisory Council, University of San Francisco Partnership and UBRI Renewals in RLUSD",
+        "date": null
+      },
+      {
+        "value": "1.5",
+        "unit": "million",
+        "context": "er includes the formation of an Advisory Council of world-class researchers, a new collaboration with the University of San Francisco (USF) and over $1.5 million in renewed university partnerships funded entirely in Ripple USD (RLUSD) — Ripple’s U.S. dollar-backed stablecoin.",
+        "source": "Ripple Expands Academic Collaboration with New Advisory Council, University of San Francisco Partnership and UBRI Renewals in RLUSD",
+        "date": null
+      },
+      {
+        "value": "1",
+        "unit": "billion",
+        "context": "The discussion also highlighted XRPL’s Automated Market Maker (AMM), which has already processed over $1 billion in swap volume, averaging $17 million per day. The launch of Ripple’s new stablecoin Ripple USD (RLUSD), which is natively issued on both XRP",
+        "source": "XRP Community Day 2025: A Record-Breaking Event Uniting the Global Community",
+        "date": null
+      },
+      {
+        "value": "17",
+        "unit": "million",
+        "context": "The discussion also highlighted XRPL’s Automated Market Maker (AMM), which has already processed over $1 billion in swap volume, averaging $17 million per day. The launch of Ripple’s new stablecoin Ripple USD (RLUSD), which is natively issued on both XRPL and Ethereum, and Ripple Custody sec",
+        "source": "XRP Community Day 2025: A Record-Breaking Event Uniting the Global Community",
+        "date": null
+      },
+      {
+        "value": "2",
+        "unit": "billion",
+        "context": "“When I joined Ripple in 2013, the entire crypto market cap was below $2 billion, and we’ve now 1000x that. I’m so happy with the position Ripple is in as we see this tidal wave—this explosion of opportunity—with serious f",
+        "source": "XRP Community Day 2025: A Record-Breaking Event Uniting the Global Community",
+        "date": null
+      },
+      {
+        "value": "100",
+        "unit": "million",
+        "context": "Long also highlighted the success of RLUSD, Ripple’s enterprise-grade USD stablecoin, which launched in December 2024 and has already crossed the $100 million market cap mark:",
+        "source": "XRP Community Day 2025: A Record-Breaking Event Uniting the Global Community",
+        "date": null
+      },
+      {
+        "value": "210",
+        "unit": "billion",
+        "context": "These advantages have helped stablecoin adoption surge across businesses and financial institutions, with the total stablecoin market cap surpassing $210 billion earlier this year. In 2022 alone, fiat-backed stablecoins processed almost $7 trillion, surpassing Mastercard and Paypal in transaction volum",
+        "source": "Stablecoins for Payments: Faster, Lower Cost Cross-Border Transactions",
+        "date": null
+      },
+      {
+        "value": "70",
+        "unit": "billion",
+        "context": "RLUSD is now fully integrated into Ripple Payments, a platform that has already processed $70 billion in transaction volume across 90+ payout markets. Designed specifically for enterprise and institutional use, RLUSD offers instant settlement",
+        "source": "Stablecoins for Payments: Faster, Lower Cost Cross-Border Transactions",
+        "date": null
+      },
+      {
+        "value": "5.7",
+        "unit": "M",
+        "context": "",
+        "source": "2024 Ripple Impact Report: Catalyzing Impact with Blockchain",
+        "date": null
+      },
+      {
+        "value": "21",
+        "unit": "M",
+        "context": "",
+        "source": "2024 Ripple Impact Report: Catalyzing Impact with Blockchain",
+        "date": null
+      },
+      {
+        "value": "200",
+        "unit": "M",
+        "context": "",
+        "source": "2024 Ripple Impact Report: Catalyzing Impact with Blockchain",
+        "date": null
+      },
+      {
+        "value": "70",
+        "unit": "billion",
+        "context": "Ripple Payments has served $70 billion in payments volume, with around-the-clock availability and global network coverage across 90+ markets representing more than 90% of the daily",
+        "source": "Crypto Momentum in the US: What’s Next for Ripple Payments",
+        "date": null
+      },
+      {
+        "value": "1.46",
+        "unit": "B",
+        "context": "",
+        "source": "Digital Asset Custody: A Guide to Crypto Custody for Institutions​",
+        "date": null
+      },
+      {
+        "value": "685",
+        "unit": "billion",
+        "context": "Remittances are a financial lifeline for nearly 800 million people worldwide. In 2024, migrants sent approximately  $685 billion to low- and middle-income countries, helping pay for family expenses, support local communities and—with these flows accounting for over 3% o",
+        "source": "Stablecoin Remittances: Efficiency, Cost & Other Benefits",
+        "date": null
+      },
+      {
+        "value": "225",
+        "unit": "million",
+        "context": "ing USD Coin (USDC) on blockchain, allowing users to send and receive funds with faster settlement, greater transparency, and lower costs. With over $225 million in stablecoin settlements already processed globally, Visa’s expansion marks a major step forward in using blockchain-based solutions to impr",
+        "source": "Stablecoin Remittances: Efficiency, Cost & Other Benefits",
+        "date": null
+      },
+      {
+        "value": "25",
+        "unit": "million",
+        "context": "s also helping push stablecoin use mainstream for a wider range of applications. In a first-of-its-kind initiative, the company recently announced a $25 million philanthropic commitment using RLUSD to fund leading education nonprofits. By leveraging blockchain-based stablecoin payments, Ripple is help",
+        "source": "Stablecoin Remittances: Efficiency, Cost & Other Benefits",
+        "date": null
+      },
+      {
+        "value": "500",
+        "unit": "million",
+        "context": "the demands of institutions, RLUSD enables fast, low-cost, and fully compliant cross-border payments and trading on XRPL. With RLUSD volume reaching $500 million in Q2 of this year, we look forward to many exciting milestones ahead.",
+        "source": "The Rise of Global Stablecoins on the XRPL: Real Utility, Real Adoption",
+        "date": null
+      },
+      {
+        "value": "210",
+        "unit": "billion",
+        "context": "**发布日期**: reached over $210 billion in January this year, with future trajectory showing no signs of slowing down anytime soon.",
+        "source": "5 Key Steps to Unlocking Stablecoin Adoption",
+        "date": null
+      },
+      {
+        "value": "210",
+        "unit": "billion",
+        "context": "**发布日期**: reached over $210 billion in January this year, with future trajectory showing no signs of slowing down anytime soon.",
+        "source": "5 Key Steps to Unlocking Stablecoin Adoption",
+        "date": null
+      },
+      {
+        "value": "400",
+        "unit": "B",
+        "context": "",
+        "source": "Ripple Roots in the Middle East as Adoption of Crypto Solutions Grows",
+        "date": null
+      },
+      {
+        "value": "40",
+        "unit": "B",
+        "context": "As interest in this industry grows, so too does the demand for secure digital asset custody solutions. Ripple’s own research shows that 40% of finance and enterprise firms in MEA already use a digital asset custody solution, the highest adoption rate of any region surveyed. Another 56% p",
+        "source": "Ripple Roots in the Middle East as Adoption of Crypto Solutions Grows",
+        "date": null
+      },
+      {
+        "value": "4",
+        "unit": "billion",
+        "context": "**发布日期**: December 4, 2025",
+        "source": "Building the One-Stop Shop for Digital Asset Infrastructure",
+        "date": null
+      },
+      {
+        "value": "4",
+        "unit": "billion",
+        "context": "**发布日期**: December 4, 2025",
+        "source": "Building the One-Stop Shop for Digital Asset Infrastructure",
+        "date": null
+      },
+      {
+        "value": "1",
+        "unit": "B",
+        "context": "",
+        "source": "Building the One-Stop Shop for Digital Asset Infrastructure",
+        "date": null
+      },
+      {
+        "value": "200",
+        "unit": "M",
+        "context": "",
+        "source": "Building the One-Stop Shop for Digital Asset Infrastructure",
+        "date": null
+      },
+      {
+        "value": "70",
+        "unit": "billion",
+        "context": "global payments network which already spans more than 90 payout markets, representing more than 90% of daily FX markets. Having processed more than $70 billion in volume, Ripple Payments is supported by the company’s deep expertise in both finance and the digital asset space.",
+        "source": "Expanding Digital Asset Adoption Across the EU",
+        "date": null
+      }
+    ],
+    "percentages": []
+  },
+  "technical_specifications": {},
+  "regulatory_information": {
+    "compliance_advantages": [
+      {
+        "keyword": "regulated",
+        "context": "PL analytics, providing deeper insights into transaction activity, liquidity, and tokenized financial products. With more issuers and asset managers choosing the XRPL, expect an increasing variety of regulated assets, from tokenized treasuries to stablecoins and institutional-grade instruments.",
+        "source": "RLUSD & XRP Analytics & Insights on RWA.xyz",
+        "date": null
+      },
+      {
+        "keyword": "regulated",
+        "context": "and a clear path from vision to reality. As someone who’s worked in enterprise blockchain for nearly a decade, I’ve witnessed firsthand the evolution of this technology from niche experimentation to regulated adoption at scale. Nowhere is this shift more evident than in the realm of real-world asset (RWA) tokenization.",
+        "source": "From Vision to Realization: Tokenizing Real Estate on the XRP Ledger",
+        "date": null
+      },
+      {
+        "keyword": "approved",
+        "context": "The work in Dubai is a significant next step. It has the potential to be the world’s first fully scaled, regulator-approved real estate tokenization initiative, and one that sets a new global benchmark.",
+        "source": "From Vision to Realization: Tokenizing Real Estate on the XRP Ledger",
+        "date": null
+      },
+      {
+        "keyword": "approved",
+        "context": "Access the RLUSD brand kit with approved symbols here.",
+        "source": "A New Era of Stablecoins: Ripple USD Begins Testing on the XRP Ledger Mainnet",
+        "date": null
+      },
+      {
+        "keyword": "compliant",
+        "context": "affords businesses the agility to integrate stablecoins into their payment flows if and when they’re ready, and the competitive edge needed to properly respond to customer demand—all while remaining compliant with local regulatory requirements.",
+        "source": "Top Cross-Border & Stablecoin Payment Providers in 2025",
+        "date": null
+      },
+      {
+        "keyword": "licensed",
+        "context": "While there are a number of stablecoins in circulation and multiple fintech payment providers, Ripple is unique in that RLUSD is fully integrated with a licensed cross-border payment solution, Ripple Payments. With a global payments network spanning 90 payout markets and more than 55 currencies, Ripple Payments customers can access flexible pay-in and pay-out",
+        "source": "Top Cross-Border & Stablecoin Payment Providers in 2025",
+        "date": null
+      },
+      {
+        "keyword": "compliant",
+        "context": "Enhancing the ‘Identity Stack’ in finance tools will enable institutions to build secure, compliant trading venues on XRPL.",
+        "source": "Institutional DeFi on the XRP Ledger: What's Live and What's Next",
+        "date": null
+      },
+      {
+        "keyword": "regulated",
+        "context": "XRPL is pioneering Institutional DeFi. Explore innovations such as AMM, DID, price oracles and other features shaping the future of regulated onchain finance.",
+        "source": "Institutional DeFi on the XRP Ledger: What's Live and What's Next",
+        "date": null
+      },
+      {
+        "keyword": "compliant",
+        "context": "According to the BCG tokenization report, the most meaningful adoption today is happening with low-risk, high-utility assets like treasuries, especially when paired with scalable infrastructure and compliant on/off ramps. XRPL delivers on that front—offering low fees, fast finality, and a growing suite of tools including upcoming support for Multi-Purpose Tokens (MPTs), a lending protocol, and Permission",
+        "source": "Tokenized Treasuries Go Live on the XRPL: Ondo Finance’s OUSG Unlocks Institutional Access with Seamless Mint & Redemptions via Ripple’s RLUSD Stablecoin",
+        "date": null
+      },
+      {
+        "keyword": "compliant",
+        "context": "one of the UK’s largest asset managers, to provide access to a money market fund tokenized on the XRP Ledger. In addition, Societe Generale-FORGE (SG-FORGE) announced its intention to deploy its MiCA-compliant stablecoin EURCV on the XRP Ledger to increase adoption and drive utility around use cases like payments.",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "keyword": "regulated",
+        "context": "Tokenization of Real World Assets (RWAs)The industry continued to witness a groundswell of interest from institutions embracing real-world asset tokenization. Archax, the first FCA regulated digital asset exchange, broker and custodian, announced its partnership with abrdn, one of the UK’s largest asset managers, to provide access to a money market fund tokenized on the XRP Ledger. In ad",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "keyword": "licensed",
+        "context": "Ripple is committed to full transparency of the reserves supporting RLUSD, providing monthly reserve reports conducted by an independent licensed third-party accounting firm.",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "keyword": "regulated",
+        "context": "et managers, and hedge funds, stablecoins offer an efficient onramp to decentralized finance (DeFi) without compromising on compliance or performance. RLUSD—built on the XRP Ledger—acts as a trusted, regulated stablecoin that institutions can use to post collateral, settle trades, and unlock liquidity across blockchain-based platforms.",
+        "source": "Stablecoin Use Cases: What Are They Used For?",
+        "date": null
+      },
+      {
+        "keyword": "compliant",
+        "context": "Ripple is at the forefront of stablecoin innovation, creating compliant, scalable, and enterprise-grade solutions that bridge traditional finance with digital assets.",
+        "source": "What is a Stablecoin? Types, How They Work & Regulations",
+        "date": null
+      },
+      {
+        "keyword": "regulated",
+        "context": "Ripple envisions a future where regulated, enterprise-grade stablecoins, such as Ripple USD, are integral to the financial ecosystem. RLUSD is designed to provide the trust and utility required for institutional adoption, ensuring compliance",
+        "source": "What is a Stablecoin? Types, How They Work & Regulations",
+        "date": null
+      },
+      {
+        "keyword": "compliant",
+        "context": "While we continue to view payments as the first killer application (and most proven!) for crypto, Ripple offers more than payments today. We provide financial institutions with simple, secure, compliant digital asset infrastructure which meaningfully improves how those customers create, store, trade and move value.",
+        "source": "Building the Future of Financial Infrastructure with Blockchain and Digital Assets",
+        "date": null
+      },
+      {
+        "keyword": "compliant",
+        "context": "To deliver these grants, Ripple partnered with Bitso and Engiven to provide compliant on- and off-ramps for universities, ensuring each institution could receive funds seamlessly while maintaining transparency and compliance. The process also gave participating universities tangible,",
+        "source": "Ripple Expands Academic Collaboration with New Advisory Council, University of San Francisco Partnership and UBRI Renewals in RLUSD",
+        "date": null
+      },
+      {
+        "keyword": "compliant",
+        "context": "Ripple is at the forefront of stablecoin innovation, creating compliant, scalable, and enterprise-grade solutions that bridge traditional finance with digital assets.",
+        "source": "What is a Stablecoin? Types, How They Work & Regulations",
+        "date": null
+      },
+      {
+        "keyword": "regulated",
+        "context": "Ripple envisions a future where regulated, enterprise-grade stablecoins, such as Ripple USD, are integral to the financial ecosystem. RLUSD is designed to provide the trust and utility required for institutional adoption, ensuring compliance",
+        "source": "What is a Stablecoin? Types, How They Work & Regulations",
+        "date": null
+      },
+      {
+        "keyword": "compliant",
+        "context": "The EMEA Innovation Spotlight featured leading projects in DeFi, RWA tokenization, and liquidity provision, with speakers from Archax and Zoniqx discussing why institutions are turning to XRPL for compliant financial products. Ripple’s Head of Developer Growth, Christina Chan, outlined the vast ecosystem expansion through grants, accelerator programs, and funding initiatives, emphasizing how XRPL’s comm",
+        "source": "XRP Community Day 2025: A Record-Breaking Event Uniting the Global Community",
+        "date": null
+      },
+      {
+        "keyword": "regulated",
+        "context": "ent underscores XRPL’s ability to support institutional-grade assets with built-in compliance features, low fees, and fast settlement times, further cementing its position as a leading blockchain for regulated financial products.",
+        "source": "XRP Community Day 2025: A Record-Breaking Event Uniting the Global Community",
+        "date": null
+      },
+      {
+        "keyword": "compliant",
+        "context": "The availability of viable on- and off-ramps so that users can easily and securely move stablecoins into and out of local currencies is also essential. Expanding access to compliant, user-friendly wallets and exchanges will be critical to unlocking global adoption, especially in underserved markets.",
+        "source": "Stablecoin Remittances: Efficiency, Cost & Other Benefits",
+        "date": null
+      },
+      {
+        "keyword": "regulated",
+        "context": "egulatory landscape supporting stablecoins continues to evolve and can vary widely by region. Some frameworks require stablecoins to be issued by local entities and backed by assets held with locally regulated institutions. But while these rules aim to protect consumers, they can introduce friction and limit the cross-border efficiency stablecoins are built to deliver.",
+        "source": "Stablecoin Remittances: Efficiency, Cost & Other Benefits",
+        "date": null
+      },
+      {
+        "keyword": "compliant",
+        "context": "terprise-grade stablecoin, is already live on the XRPL and backed 1:1 by USD deposits and other cash equivalents. Designed to meet the demands of institutions, RLUSD enables fast, low-cost, and fully compliant cross-border payments and trading on XRPL. With RLUSD volume reaching $500 million in Q2 of this year, we look forward to many exciting milestones ahead.",
+        "source": "The Rise of Global Stablecoins on the XRPL: Real Utility, Real Adoption",
+        "date": null
+      },
+      {
+        "keyword": "regulated",
+        "context": "USDC, the world’s largest regulated stablecoin issued by Circle, went live on the XRPL today. As a fully reserved, dollar-backed stablecoin, USDC will unlock new corridors for remittances, decentralized finance (DeFi), and enterprise-g",
+        "source": "The Rise of Global Stablecoins on the XRPL: Real Utility, Real Adoption",
+        "date": null
+      },
+      {
+        "keyword": "licensed",
+        "context": "XSGD, launched by StraitsX, is one of the most regulated and widely used stablecoins in Asia. Backed 1:1 by the Singapore dollar and issued by a licensed Major Payment Institution regulated by the Monetary Authority of Singapore, XSGD is already live on multiple chains. Its launch on XRPL makes it easier to integrate fast, low-cost payments within a r",
+        "source": "The Rise of Global Stablecoins on the XRPL: Real Utility, Real Adoption",
+        "date": null
+      },
+      {
+        "keyword": "compliant",
+        "context": "ipple has recently announced a signed Memorandum of Understanding (MOU) with SBI Holdings to distribute RLUSD in Japan. This partnership could serve as an example of how to bring an enterprise-grade, compliant stablecoin into a highly regulated market. More broadly, it is a real-world exploration of how a global asset can operate within a specific national framework, providing valuable lessons for achievin",
+        "source": "Crypto Interoperability: Why Global Regulatory Convergence is Key to Stablecoin Fungibility",
+        "date": null
+      },
+      {
+        "keyword": "regulated",
+        "context": "discouraging bank participation, as the capital requirements are overly punitive and don't align with actual risks. This could effectively push a growing and innovative sector to operate outside the regulated banking system, undermining the goal of comprehensive financial stability.",
+        "source": "Crypto Interoperability: Why Global Regulatory Convergence is Key to Stablecoin Fungibility",
+        "date": null
+      },
+      {
+        "keyword": "regulated",
+        "context": "Stablecoins are universally accessible and operate on inherently global technology, but their use and issuance remains subject to  locally regulated financial environments. To foster adoption, it’s essential that regulatory frameworks ensure consistency across jurisdictions while allowing for region-specific adaptations. International organizatio",
+        "source": "5 Key Steps to Unlocking Stablecoin Adoption",
+        "date": null
+      },
+      {
+        "keyword": "regulated",
+        "context": "o truly serve both institutional finance and the growing onchain economy, stablecoins must exist wherever demand and utility are. As chains continue to build for real-world use, the need for a highly regulated stablecoin is stronger than ever.",
+        "source": "The Multichain Future is Here: Ripple USD (RLUSD) Expands to L2s with Wormhole’s NTT Standard",
+        "date": null
+      },
+      {
+        "keyword": "compliant",
+        "context": "Together, these partnerships ensure RLUSD is not only available in Africa but embedded in the region’s financial infrastructure—delivering a compliant, enterprise-grade stablecoin through platforms millions already rely on.",
+        "source": "RLUSD in Africa: A New Chapter for Stablecoins and Financial Inclusion",
+        "date": null
+      },
+      {
+        "keyword": "regulated",
+        "context": "Where Palisade custodies assets and Rail moves them, Ripple Prime ensures they can be traded efficiently, financed responsibly and accessed through regulated channels. It adds the institutional sophistication that enterprises expect when entering larger-scale or more complex digital asset markets.",
+        "source": "Building the One-Stop Shop for Digital Asset Infrastructure",
+        "date": null
+      }
+    ],
+    "sec": [
+      {
+        "context": "With the court’s decision in the SEC's case against Ripple affirming that XRP is not, in and of itself, a security, XRP and BTC are still the only two tokens with regulatory clarity in the U.S. Since the ruling, every U.S. exchange that",
+        "source": "Q3 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "context": "ally, XRP stood out with a 280% surge during Q4. This rise reflected more than just market dynamics—it was a recovery years in the making. Ripple and the broader XRP ecosystem had been stifled by the SEC’s actions, which artificially manipulated the market, dampened trader confidence, and held back growth. Seven years ago, before the SEC anointed ETH and attacked XRP and Ripple, XRP was the second mo",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "context": "rency from industry players. However, the reality is that the report has not had the intended effect. In many instances, Ripple’s transparency has been used against the company—most notably by former SEC leadership.",
+        "source": "Q1 2025 XRP Markets Report",
+        "date": null
+      },
+      {
+        "context": "Despite historically heavy resistance to all things crypto from the Securities and Exchange Commission (SEC), the US agency approved spot bitcoin ETFs in 2024. Many Swell panelists acknowledged the significance of this move as TradFi finally recognizes rising demand for digital asset exposure from investor",
+        "source": "4 Key Themes from Ripple’s Annual Swell Conference",
+        "date": null
+      },
+      {
+        "context": "Digital asset regulation in the US is rapidly shifting. Just last week, the Securities and Exchange Commission (SEC) rescinded SAB 121 for crypto assets, which would have imposed prohibitive requirements on banks offering digital asset custody services. Congress had previously voted to overturn SAB 121 last year w",
+        "source": "Crypto Momentum in the US: What’s Next for Ripple Payments",
+        "date": null
+      }
+    ],
+    "federal reserve": [
+      {
+        "context": "The U.S. Federal Reserve cut rates by 50 basis points, after a prolonged period of tightening. This has seemingly paved the way for several other central banks—namely China, Japan, Europe and the UK—to follow suit with less",
+        "source": "Q3 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "context": "rked a turning point for the crypto market, sparking optimism for a new era of growth for the industry, specifically in the U.S. Following President Donald Trump’s victory, markets focused on how the Federal Reserve would navigate interest rate cuts, wary of triggering inflation. The Fed’s cautious approach contributed to a stable environment, which coincided with a broad rally across global assets, including cr",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      }
+    ],
+    "mica": [
+      {
+        "context": "While there was broad optimism about global regulatory momentum—from Europe’s MiCA framework to progress surrounding the U.S. GENIUS Act—speakers agreed there is more work to be done. Standardization across markets emerged as a rallying cry. Reciprocal licensing regimes, harmonized",
+        "source": "Five Themes that Defined Ripple Swell 2025",
+        "date": null
+      },
+      {
+        "context": "Global Regulatory DevelopmentsIn Europe, the Markets in Crypto-Assets (MiCA) framework officially came into effect, providing a comprehensive regulatory structure for crypto activities across EU member states. Meanwhile, the UK unveiled a detailed roadmap for crypto regulati",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      },
+      {
+        "context": "The Markets in Crypto-Assets (MiCA) regulation introduces a comprehensive framework for stablecoin issuers in the EU. Key requirements include:",
+        "source": "What is a Stablecoin? Types, How They Work & Regulations",
+        "date": null
+      },
+      {
+        "context": "rs and the first BTC and ETH Spot ETFs have been approved in the U.S.; BlackRock launched its first tokenized fund issued on a public blockchain; the EU is rolling out comprehensive crypto rules with MiCA; and financial institutions and payments companies like Fidelity, Itaú Unibanco, Stripe and PayPal are making it easy for their customers to trade, hold and use crypto assets. It goes without saying",
+        "source": "Building the Future of Financial Infrastructure with Blockchain and Digital Assets",
+        "date": null
+      },
+      {
+        "context": "The Markets in Crypto-Assets (MiCA) regulation introduces a comprehensive framework for stablecoin issuers in the EU. Key requirements include:",
+        "source": "What is a Stablecoin? Types, How They Work & Regulations",
+        "date": null
+      },
+      {
+        "context": "Similarly, providers must be ready to comply with always-changing or emerging regulatory requirements—as well as variances between countries and jurisdictions. For example, MiCA in Europe; new regulatory frameworks in APAC; shifts in US regulation that enables banks to offer digital asset custody services—each of these is helping to define the role of digital assets and digi",
+        "source": "Digital Asset Custody: A Guide to Crypto Custody for Institutions​",
+        "date": null
+      },
+      {
+        "context": "Ripple’s growing momentum in Europe as the region capitalizes on the implementation of MiCA and its increasing adoption of digital asset services. Read more.",
+        "source": "Expanding Digital Asset Adoption Across the EU",
+        "date": null
+      }
+    ],
+    "fca": [
+      {
+        "context": "Tokenization of Real World Assets (RWAs)The industry continued to witness a groundswell of interest from institutions embracing real-world asset tokenization. Archax, the first FCA regulated digital asset exchange, broker and custodian, announced its partnership with abrdn, one of the UK’s largest asset managers, to provide access to a money market fund tokenized on the XRP Led",
+        "source": "Q4 2024 XRP Markets Report",
+        "date": null
+      }
+    ],
+    "nydfs": [
+      {
+        "context": "stablecoin with these principles in mind. Ripple USD (RLUSD) is compliance-first, enterprise-grade, and purpose-built for cross-border payments. It’s fully backed 1:1 by U.S. dollar reserves, held at reputable U.S. banks, and issued in accordance with the New York Department of Financial Services (NYDFS) regulatory framework, one of the most stringent stablecoin regimes globally. Issued on the XRP Ledger and Ethereum, RLUSD benefits from fast settlement, low fees, and native interoperability with other assets and applications.",
+        "source": "Not all Stablecoins are Created Equal: Why Infrastructure Matters More than Hype",
+        "date": null
+      },
+      {
+        "context": "RLUSD is issued under a New York Department of Financial Services (NYDFS) Limited Purpose Trust Company. This charter ensures bank-level oversight and regulation, offering a level of confidence few stablecoins can match. Furthermore, Ripple has applied for an OCC charter, which would ultimately provide RLUSD with both state and Federal oversight—a dual regulatory struct",
+        "source": "The Multichain Future is Here: Ripple USD (RLUSD) Expands to L2s with Wormhole’s NTT Standard",
+        "date": null
+      },
+      {
+        "context": "",
+        "source": "Ripple Roots in the Middle East as Adoption of Crypto Solutions Grows",
+        "date": null
+      }
+    ],
+    "occ": [
+      {
+        "context": "vices (NYDFS) Limited Purpose Trust Company. This charter ensures bank-level oversight and regulation, offering a level of confidence few stablecoins can match. Furthermore, Ripple has applied for an OCC charter, which would ultimately provide RLUSD with both state and Federal oversight—a dual regulatory structure that no stablecoin currently holds.",
+        "source": "The Multichain Future is Here: Ripple USD (RLUSD) Expands to L2s with Wormhole’s NTT Standard",
+        "date": null
+      }
+    ],
+    "mas": [
+      {
+        "context": "ers need custody systems with regulatory compliance built in from the start. In Singapore, for example, Digital Payment Token (DPT) service providers regulated by the Monetary Authority of Singapore (MAS) are required to segregate customer assets, maintain robust documentation for asset recovery, and implement strong internal controls. Meeting these expectations often involves using dedicated ledgers",
+        "source": "Digital Asset Custody: Building Institutional Resilience, Compliance, and Scaled",
+        "date": null
+      }
+    ]
+  },
+  "dual_asset_strategy": {
+    "cases": [
+      {
+        "keyword": "both",
+        "context": "Read the latest updates on Ripple USD (RLUSD) stablecoin, including beta testing on both XRP Ledger and Ethereum mainnets.",
+        "source": "A New Era of Stablecoins: Ripple USD Begins Testing on the XRP Ledger Mainnet",
+        "date": null
+      },
+      {
+        "keyword": "both",
+        "context": "The integration of RLUSD is both additive and complementary to XRP. There are many use cases where customers may want to hold, buy or trade tokenized USD onchain, and RLUSD provides speed, transparency and cost savings along with multi-chain issuance and programmable options. And for major currency corridors with high liquidity wh",
+        "source": "Ushering in the Future of Crypto Payments with Stablecoins",
+        "date": null
+      },
+      {
+        "keyword": "alongside",
+        "context": "Ondo Finance continues to lead the way in real-world asset tokenization, with over $1.3B in TVL, now expanding support to the XRPL. OUSG was the first tokenized security to achieve material adoption and, with over $670M in TVL, remains one of the largest tokenized treasury products in the market—alongside offerings from BlackRock and Franklin Templeton. Now, for the first time, Qualified Purchasers can seamlessly subscribe and redeem OUSG on XRPL around the clock, using RLUSD as a stable settlement asset.",
+        "source": "Tokenized Treasuries Go Live on the XRPL: Ondo Finance’s OUSG Unlocks Institutional Access with Seamless Mint & Redemptions via Ripple’s RLUSD Stablecoin",
+        "date": null
+      },
+      {
+        "keyword": "alongside",
+        "context": "ion to launch a stablecoin, called Ripple USD (RLUSD) on the XRP Ledger and Ethereum blockchains. This is a milestone for Ripple’s business and a significant next step in bridging the gap between traditional finance and crypto. Once Ripple USD launches, we plan to integrate it into Ripple Payments, alongside XRP,  to serve customers' growing needs and evolving use cases in cross-border payments.",
+        "source": "Building the Future of Financial Infrastructure with Blockchain and Digital Assets",
+        "date": null
+      },
+      {
+        "keyword": "alongside",
+        "context": "Hex Trust announced the issuance of wXRP for cross-chain interoperability, a step that will make it significantly easier for XRP holders to use XRP alongside RLUSD as a premier trading and liquidity pair on supported chains.",
+        "source": "The Multichain Future is Here: Ripple USD (RLUSD) Expands to L2s with Wormhole’s NTT Standard",
+        "date": null
+      }
+    ],
+    "total_cases": 5
+  },
+  "competitive_landscape": {
+    "competitor_mentions": {
+      "DAI": 18,
+      "USDC": 12,
+      "USDT": 6,
+      "Tether": 5,
+      "Circle": 3,
+      "MakerDAO": 2
+    },
+    "total_competitors_tracked": 6
+  }
+}
